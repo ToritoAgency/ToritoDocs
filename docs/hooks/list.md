@@ -67,142 +67,142 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `AdjustTokenPrivileges` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1812` | snapshot state |  |
-| `CloseServiceHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:191` | snapshot state |  |
-| `ControlService` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:178` | snapshot state |  |
-| `ControlServiceExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1538` | snapshot state |  |
-| `CreateProcessWithLogonW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1622` | snapshot state |  |
-| `CreateProcessWithTokenW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1648` | snapshot state |  |
-| `CreateServiceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:221` | snapshot state |  |
-| `CreateServiceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:246` | snapshot state |  |
-| `CryptAcquireContextA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:16` | not yet migrated |  |
-| `CryptAcquireContextW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:46` | not yet migrated |  |
+| `AdjustTokenPrivileges` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1802` | snapshot state |  |
+| `CloseServiceHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:189` | snapshot state |  |
+| `ControlService` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:176` | snapshot state |  |
+| `ControlServiceExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1536` | snapshot state |  |
+| `CreateProcessWithLogonW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1615` | snapshot state |  |
+| `CreateProcessWithTokenW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1638` | snapshot state |  |
+| `CreateServiceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:219` | snapshot state |  |
+| `CreateServiceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:244` | snapshot state |  |
+| `CryptAcquireContextA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:14` | not yet migrated |  |
+| `CryptAcquireContextW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:44` | not yet migrated |  |
 | `CryptBinaryToStringA` | edit | `hooks/advapi32_1.lua` |  |  |
 | `CryptBinaryToStringW` | edit | `hooks/advapi32_1.lua` |  |  |
-| `CryptCreateHash` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1991` | not yet migrated |  |
+| `CryptCreateHash` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1981` | not yet migrated |  |
 | `CryptDecodeMessage` | edit | `hooks/advapi32_1.lua` |  |  |
-| `CryptDecrypt` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:71` | snapshot state |  |
+| `CryptDecrypt` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:69` | snapshot state |  |
 | `CryptDecryptMessage` | edit | `hooks/advapi32_1.lua` |  |  |
-| `CryptDeriveKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2017` | not yet migrated |  |
+| `CryptDeriveKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2007` | not yet migrated |  |
 | `CryptDestroyHash` | edit | `hooks/advapi32_1.lua` |  |  |
-| `CryptDestroyKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2045` | not yet migrated |  |
-| `CryptDuplicateKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2059` | not yet migrated |  |
+| `CryptDestroyKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2035` | not yet migrated |  |
+| `CryptDuplicateKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2049` | not yet migrated |  |
 | `CryptEncrypt` | edit | `hooks/advapi32_1.lua` |  |  |
 | `CryptEncryptMessage` | edit | `hooks/advapi32_1.lua` |  |  |
-| `CryptEnumProvidersA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2081` | snapshot state |  |
-| `CryptEnumProvidersW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2096` | snapshot state |  |
-| `CryptExportKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2110` | not yet migrated |  |
-| `CryptGenKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2148` | not yet migrated |  |
+| `CryptEnumProvidersA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2071` | snapshot state |  |
+| `CryptEnumProvidersW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2086` | snapshot state |  |
+| `CryptExportKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2100` | not yet migrated |  |
+| `CryptGenKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2138` | not yet migrated |  |
 | `CryptGenRandom` | edit | `hooks/advapi32_1.lua` |  |  |
 | `CryptGetHashParam` | edit | `hooks/advapi32_1.lua` |  |  |
 | `CryptHashData` | edit | `hooks/advapi32_1.lua` |  |  |
 | `CryptHashMessage` | edit | `hooks/advapi32_1.lua` |  |  |
 | `CryptHashSessionKey` | edit | `hooks/advapi32_1.lua` |  |  |
-| `CryptImportKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:125` | snapshot state |  |
+| `CryptImportKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:123` | snapshot state |  |
 | `CryptProtectData` | edit | `hooks/advapi32_1.lua` |  |  |
-| `CryptProtectMemory` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2179` | memory/loader |  |
+| `CryptProtectMemory` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2169` | memory/loader |  |
 | `CryptReleaseContext` | edit | `hooks/advapi32_1.lua` |  |  |
-| `CryptSetKeyParam` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2193` | not yet migrated |  |
+| `CryptSetKeyParam` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2183` | not yet migrated |  |
 | `CryptStringToBinaryA` | edit | `hooks/advapi32_1.lua` |  |  |
 | `CryptStringToBinaryW` | edit | `hooks/advapi32_1.lua` |  |  |
 | `CryptUnprotectData` | edit | `hooks/advapi32_1.lua` |  |  |
-| `CryptUnprotectMemory` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2221` | not yet migrated |  |
-| `CveEventWrite` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:128` | not yet migrated |  |
-| `DeleteService` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:271` | snapshot state |  |
-| `DeregisterEventSource` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1485` | not yet migrated |  |
-| `DuplicateToken` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1844` | snapshot state |  |
-| `EnableTrace` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2319` | not yet migrated |  |
-| `EnableTraceEx` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2328` | not yet migrated |  |
-| `EtwEventRegister` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:67` | not yet migrated |  |
-| `EtwEventSetInformation` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:95` | not yet migrated |  |
-| `EtwEventUnregister` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:113` | not yet migrated |  |
-| `EventAccessQuery` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:150` | not yet migrated |  |
-| `EventRegister` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:67` | not yet migrated |  |
-| `EventSetInformation` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:95` | not yet migrated |  |
-| `EventUnregister` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:113` | not yet migrated |  |
-| `GetCurrentHwProfileA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1671` | not yet migrated |  |
-| `GetCurrentHwProfileW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1701` | not yet migrated |  |
-| `GetUserNameA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2250` | snapshot state |  |
-| `GetUserNameW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2284` | snapshot state |  |
-| `ImpersonateLoggedOnUser` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1871` | snapshot state |  |
-| `InitiateShutdownW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1578` | snapshot state |  |
-| `InitiateSystemShutdownExW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1731` | snapshot state |  |
-| `InitiateSystemShutdownW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1754` | snapshot state |  |
-| `LookupAccountNameA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1888` | snapshot state |  |
-| `LookupPrivilegeValueA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1914` | snapshot state |  |
-| `LookupPrivilegeValueW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1943` | snapshot state |  |
-| `LsaOpenPolicy` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1972` | snapshot state |  |
-| `OpenProcessToken` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1777` | snapshot state |  |
-| `OpenSCManagerA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:313` | snapshot state |  |
-| `OpenSCManagerW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:327` | snapshot state |  |
-| `OpenServiceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:341` | snapshot state |  |
-| `OpenServiceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:355` | snapshot state |  |
-| `OpenThreadToken` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:295` | snapshot state |  |
-| `QueryServiceStatus` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:369` | snapshot state |  |
-| `QueryServiceStatusEx` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:392` | snapshot state |  |
-| `QueryTraceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2337` | not yet migrated |  |
-| `QueryTraceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2346` | not yet migrated |  |
-| `QueryUsersOnEncryptedFile` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2235` | snapshot state |  |
-| `RegCloseKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:597` | snapshot state |  |
-| `RegConnectRegistryA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:614` | snapshot state |  |
-| `RegCopyTreeA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:638` | snapshot state |  |
-| `RegCreateKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:664` | snapshot state |  |
-| `RegCreateKeyExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:437` | snapshot state |  |
-| `RegCreateKeyExW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:453` | snapshot state |  |
-| `RegCreateKeyTransactedA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:679` | snapshot state |  |
-| `RegDeleteKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:468` | snapshot state |  |
-| `RegDeleteKeyExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:696` | snapshot state |  |
-| `RegDeleteKeyExW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:711` | snapshot state |  |
-| `RegDeleteKeyTransactedA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:725` | snapshot state |  |
-| `RegDeleteKeyValueA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:740` | snapshot state |  |
-| `RegDeleteKeyW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:482` | snapshot state |  |
-| `RegDeleteTreeA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:762` | snapshot state |  |
-| `RegDeleteValueA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:795` | snapshot state |  |
-| `RegDeleteValueW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:809` | snapshot state |  |
-| `RegEnumKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:823` | snapshot state |  |
-| `RegEnumKeyExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:853` | snapshot state |  |
-| `RegEnumKeyExW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:869` | snapshot state |  |
-| `RegEnumKeyW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:838` | snapshot state |  |
-| `RegEnumValueA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:884` | snapshot state |  |
-| `RegEnumValueW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:903` | snapshot state |  |
-| `RegFlushKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:921` | snapshot state |  |
-| `RegGetKeySecurity` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:937` | snapshot state |  |
-| `RegGetValueA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:972` | snapshot state |  |
-| `RegisterEventSourceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1422` | not yet migrated |  |
-| `RegisterHotKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1391` | snapshot state |  |
-| `RegisterRawInputDevices` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1408` | snapshot state |  |
-| `RegLoadKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1015` | snapshot state |  |
-| `RegLoadMUIStringA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1039` | not yet migrated |  |
-| `RegNotifyChangeKeyValue` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1057` | snapshot state |  |
-| `RegOpenCurrentUser` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1076` | snapshot state |  |
-| `RegOpenKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1094` | snapshot state |  |
-| `RegOpenKeyExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:496` | snapshot state |  |
-| `RegOpenKeyExW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:512` | snapshot state |  |
-| `RegOpenKeyTransactedA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1109` | snapshot state |  |
-| `RegOpenUserClassesRoot` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1125` | snapshot state |  |
-| `RegOverridePredefKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1143` | not yet migrated |  |
-| `RegQueryInfoKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1159` | snapshot state |  |
-| `RegQueryInfoKeyW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1168` | snapshot state |  |
-| `RegQueryMultipleValuesA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1177` | snapshot state |  |
-| `RegQueryValueExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:527` | snapshot state |  |
-| `RegQueryValueExW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:545` | snapshot state |  |
-| `RegReplaceKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1239` | not yet migrated |  |
-| `RegRestoreKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1257` | not yet migrated |  |
-| `RegSaveKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1273` | not yet migrated |  |
-| `RegSaveKeyExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1291` | not yet migrated |  |
-| `RegSetKeySecurity` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1307` | snapshot state |  |
-| `RegSetKeyValueA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1323` | snapshot state |  |
-| `RegSetValueExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:562` | snapshot state |  |
-| `RegSetValueExW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:580` | snapshot state |  |
-| `RegUnLoadKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1373` | not yet migrated |  |
-| `ReportEventW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1440` | not yet migrated |  |
-| `SaferIdentifyLevel` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2355` | not yet migrated |  |
-| `SetThreadToken` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1795` | snapshot state |  |
-| `StartServiceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1498` | snapshot state |  |
-| `StartServiceCtrlDispatcherA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1602` | snapshot state |  |
-| `StartServiceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1518` | snapshot state |  |
-| `UpdateTraceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2370` | not yet migrated |  |
-| `UpdateTraceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2379` | not yet migrated |  |
+| `CryptUnprotectMemory` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2211` | not yet migrated |  |
+| `CveEventWrite` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:127` | not yet migrated |  |
+| `DeleteService` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:269` | snapshot state |  |
+| `DeregisterEventSource` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1483` | not yet migrated |  |
+| `DuplicateToken` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1834` | snapshot state |  |
+| `EnableTrace` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2309` | not yet migrated |  |
+| `EnableTraceEx` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2318` | not yet migrated |  |
+| `EtwEventRegister` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:66` | not yet migrated |  |
+| `EtwEventSetInformation` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:94` | not yet migrated |  |
+| `EtwEventUnregister` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:112` | not yet migrated |  |
+| `EventAccessQuery` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:149` | not yet migrated |  |
+| `EventRegister` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:66` | not yet migrated |  |
+| `EventSetInformation` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:94` | not yet migrated |  |
+| `EventUnregister` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:112` | not yet migrated |  |
+| `GetCurrentHwProfileA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1661` | not yet migrated |  |
+| `GetCurrentHwProfileW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1691` | not yet migrated |  |
+| `GetUserNameA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2240` | snapshot state |  |
+| `GetUserNameW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2274` | snapshot state |  |
+| `ImpersonateLoggedOnUser` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1861` | snapshot state |  |
+| `InitiateShutdownW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1576` | snapshot state |  |
+| `InitiateSystemShutdownExW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1721` | snapshot state |  |
+| `InitiateSystemShutdownW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1744` | snapshot state |  |
+| `LookupAccountNameA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1878` | snapshot state |  |
+| `LookupPrivilegeValueA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1904` | snapshot state |  |
+| `LookupPrivilegeValueW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1933` | snapshot state |  |
+| `LsaOpenPolicy` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1962` | snapshot state |  |
+| `OpenProcessToken` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1767` | snapshot state |  |
+| `OpenSCManagerA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:311` | snapshot state |  |
+| `OpenSCManagerW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:325` | snapshot state |  |
+| `OpenServiceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:339` | snapshot state |  |
+| `OpenServiceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:353` | snapshot state |  |
+| `OpenThreadToken` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:293` | snapshot state |  |
+| `QueryServiceStatus` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:367` | snapshot state |  |
+| `QueryServiceStatusEx` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:390` | snapshot state |  |
+| `QueryTraceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2327` | not yet migrated |  |
+| `QueryTraceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2336` | not yet migrated |  |
+| `QueryUsersOnEncryptedFile` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2225` | snapshot state |  |
+| `RegCloseKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:595` | snapshot state |  |
+| `RegConnectRegistryA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:612` | snapshot state |  |
+| `RegCopyTreeA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:636` | snapshot state |  |
+| `RegCreateKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:662` | snapshot state |  |
+| `RegCreateKeyExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:435` | snapshot state |  |
+| `RegCreateKeyExW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:451` | snapshot state |  |
+| `RegCreateKeyTransactedA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:677` | snapshot state |  |
+| `RegDeleteKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:466` | snapshot state |  |
+| `RegDeleteKeyExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:694` | snapshot state |  |
+| `RegDeleteKeyExW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:709` | snapshot state |  |
+| `RegDeleteKeyTransactedA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:723` | snapshot state |  |
+| `RegDeleteKeyValueA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:738` | snapshot state |  |
+| `RegDeleteKeyW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:480` | snapshot state |  |
+| `RegDeleteTreeA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:760` | snapshot state |  |
+| `RegDeleteValueA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:793` | snapshot state |  |
+| `RegDeleteValueW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:807` | snapshot state |  |
+| `RegEnumKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:821` | snapshot state |  |
+| `RegEnumKeyExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:851` | snapshot state |  |
+| `RegEnumKeyExW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:867` | snapshot state |  |
+| `RegEnumKeyW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:836` | snapshot state |  |
+| `RegEnumValueA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:882` | snapshot state |  |
+| `RegEnumValueW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:901` | snapshot state |  |
+| `RegFlushKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:919` | snapshot state |  |
+| `RegGetKeySecurity` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:935` | snapshot state |  |
+| `RegGetValueA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:970` | snapshot state |  |
+| `RegisterEventSourceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1420` | not yet migrated |  |
+| `RegisterHotKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1389` | snapshot state |  |
+| `RegisterRawInputDevices` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1406` | snapshot state |  |
+| `RegLoadKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1013` | snapshot state |  |
+| `RegLoadMUIStringA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1037` | not yet migrated |  |
+| `RegNotifyChangeKeyValue` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1055` | snapshot state |  |
+| `RegOpenCurrentUser` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1074` | snapshot state |  |
+| `RegOpenKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1092` | snapshot state |  |
+| `RegOpenKeyExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:494` | snapshot state |  |
+| `RegOpenKeyExW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:510` | snapshot state |  |
+| `RegOpenKeyTransactedA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1107` | snapshot state |  |
+| `RegOpenUserClassesRoot` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1123` | snapshot state |  |
+| `RegOverridePredefKey` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1141` | not yet migrated |  |
+| `RegQueryInfoKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1157` | snapshot state |  |
+| `RegQueryInfoKeyW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1166` | snapshot state |  |
+| `RegQueryMultipleValuesA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1175` | snapshot state |  |
+| `RegQueryValueExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:525` | snapshot state |  |
+| `RegQueryValueExW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:543` | snapshot state |  |
+| `RegReplaceKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1237` | not yet migrated |  |
+| `RegRestoreKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1255` | not yet migrated |  |
+| `RegSaveKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1271` | not yet migrated |  |
+| `RegSaveKeyExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1289` | not yet migrated |  |
+| `RegSetKeySecurity` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1305` | snapshot state |  |
+| `RegSetKeyValueA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1321` | snapshot state |  |
+| `RegSetValueExA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:560` | snapshot state |  |
+| `RegSetValueExW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:578` | snapshot state |  |
+| `RegUnLoadKeyA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1371` | not yet migrated |  |
+| `ReportEventW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1438` | not yet migrated |  |
+| `SaferIdentifyLevel` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2345` | not yet migrated |  |
+| `SetThreadToken` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1785` | snapshot state |  |
+| `StartServiceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1496` | snapshot state |  |
+| `StartServiceCtrlDispatcherA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1600` | snapshot state |  |
+| `StartServiceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1516` | snapshot state |  |
+| `UpdateTraceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2360` | not yet migrated |  |
+| `UpdateTraceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:2369` | not yet migrated |  |
 
 ## amsi { #amsi }
 
@@ -215,30 +215,30 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
 | `BCryptCloseAlgorithmProvider` | edit | `hooks/bcrypt.lua` |  |  |
-| `BCryptCreateHash` | wrap | `src/Hooks/DllHooks/Bcrypt.cpp:11` | not yet migrated | `hooks/wrap_bcrypt.lua` |
+| `BCryptCreateHash` | wrap | `src/Hooks/DllHooks/Bcrypt.cpp:10` | not yet migrated | `hooks/wrap_bcrypt.lua` |
 | `BCryptDecrypt` | edit | `hooks/bcrypt.lua` |  |  |
 | `BCryptDeriveKey` | edit | `hooks/bcrypt.lua` |  |  |
 | `BCryptDestroyHash` | edit | `hooks/bcrypt.lua` |  |  |
 | `BCryptEncrypt` | edit | `hooks/bcrypt.lua` |  |  |
 | `BCryptGenRandom` | edit | `hooks/bcrypt.lua` |  |  |
 | `BCryptHashData` | edit | `hooks/bcrypt.lua` |  |  |
-| `BCryptImportKey` | wrap | `src/Hooks/DllHooks/Bcrypt.cpp:31` | not yet migrated | `hooks/wrap_bcrypt.lua` |
-| `BCryptImportKeyPair` | wrap | `src/Hooks/DllHooks/Bcrypt.cpp:58` | not yet migrated | `hooks/wrap_bcrypt.lua` |
+| `BCryptImportKey` | wrap | `src/Hooks/DllHooks/Bcrypt.cpp:30` | not yet migrated | `hooks/wrap_bcrypt.lua` |
+| `BCryptImportKeyPair` | wrap | `src/Hooks/DllHooks/Bcrypt.cpp:57` | not yet migrated | `hooks/wrap_bcrypt.lua` |
 | `BCryptKeyDerivation` | edit | `hooks/bcrypt.lua` |  |  |
-| `BCryptOpenAlgorithmProvider` | wrap | `src/Hooks/DllHooks/Bcrypt.cpp:85` | not yet migrated | `hooks/wrap_bcrypt.lua` |
+| `BCryptOpenAlgorithmProvider` | wrap | `src/Hooks/DllHooks/Bcrypt.cpp:84` | not yet migrated | `hooks/wrap_bcrypt.lua` |
 
 ## combase { #combase }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `CLSIDFromProgID` | wrap | `src/Hooks/DllHooks/Ole32.cpp:15` | not yet migrated |  |
-| `CLSIDFromProgIDEx` | wrap | `src/Hooks/DllHooks/Ole32.cpp:35` | not yet migrated |  |
-| `CoCreateInstance` | wrap | `src/Hooks/DllHooks/Combase.cpp:136` | not yet migrated |  |
-| `CoCreateInstanceEx` | wrap | `src/Hooks/DllHooks/Combase.cpp:161` | not yet migrated |  |
-| `CoGetClassObject` | wrap | `src/Hooks/DllHooks/Combase.cpp:194` | not yet migrated |  |
-| `CoGetObject` | wrap | `src/Hooks/DllHooks/Combase.cpp:217` | not yet migrated |  |
-| `RoInitialize` | wrap | `src/Hooks/DllHooks/Combase.cpp:15` | not yet migrated |  |
-| `RoUninitialize` | wrap | `src/Hooks/DllHooks/Combase.cpp:47` | not yet migrated |  |
+| `CLSIDFromProgID` | wrap | `src/Hooks/DllHooks/Ole32.cpp:14` | not yet migrated |  |
+| `CLSIDFromProgIDEx` | wrap | `src/Hooks/DllHooks/Ole32.cpp:34` | not yet migrated |  |
+| `CoCreateInstance` | wrap | `src/Hooks/DllHooks/Combase.cpp:140` | not yet migrated |  |
+| `CoCreateInstanceEx` | wrap | `src/Hooks/DllHooks/Combase.cpp:165` | not yet migrated |  |
+| `CoGetClassObject` | wrap | `src/Hooks/DllHooks/Combase.cpp:198` | not yet migrated |  |
+| `CoGetObject` | wrap | `src/Hooks/DllHooks/Combase.cpp:221` | not yet migrated |  |
+| `RoInitialize` | wrap | `src/Hooks/DllHooks/Combase.cpp:14` | not yet migrated |  |
+| `RoUninitialize` | wrap | `src/Hooks/DllHooks/Combase.cpp:46` | not yet migrated |  |
 
 ## crypt32 { #crypt32 }
 
@@ -250,7 +250,7 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 | `CryptDecryptMessage` | edit | `hooks/crypt32.lua` |  |  |
 | `CryptEncryptMessage` | edit | `hooks/crypt32.lua` |  |  |
 | `CryptHashMessage` | edit | `hooks/crypt32.lua` |  |  |
-| `CryptImportPublicKeyInfo` | wrap | `src/Hooks/DllHooks/Crypt32.cpp:15` | not yet migrated | `hooks/wrap_crypt32.lua` |
+| `CryptImportPublicKeyInfo` | wrap | `src/Hooks/DllHooks/Crypt32.cpp:14` | not yet migrated | `hooks/wrap_crypt32.lua` |
 | `CryptProtectData` | edit | `hooks/crypt32.lua` |  |  |
 | `CryptProtectMemory` | edit | `hooks/crypt32.lua` |  |  |
 | `CryptSignMessage` | edit | `hooks/crypt32.lua` |  |  |
@@ -264,7 +264,7 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `SystemFunction036` | wrap | `src/Hooks/DllHooks/Cryptbase.cpp:15` | not yet migrated | `hooks/cryptbase.lua` |
+| `SystemFunction036` | wrap | `src/Hooks/DllHooks/Cryptbase.cpp:14` | not yet migrated | `hooks/cryptbase.lua` |
 | `SystemFunction040` | edit | `hooks/cryptbase.lua` |  |  |
 | `SystemFunction041` | edit | `hooks/cryptbase.lua` |  |  |
 
@@ -272,7 +272,7 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `CryptRetrieveObjectByUrlW` | wrap | `src/Hooks/DllHooks/Cryptnet.cpp:15` | not yet migrated |  |
+| `CryptRetrieveObjectByUrlW` | wrap | `src/Hooks/DllHooks/Cryptnet.cpp:14` | not yet migrated |  |
 
 ## dnsapi { #dnsapi }
 
@@ -287,14 +287,14 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `BitBlt` | wrap | `src/Hooks/DllHooks/Gdi32.cpp:15` | not yet migrated |  |
-| `StretchBlt` | wrap | `src/Hooks/DllHooks/Gdi32.cpp:37` | not yet migrated |  |
+| `BitBlt` | wrap | `src/Hooks/DllHooks/Gdi32.cpp:14` | not yet migrated |  |
+| `StretchBlt` | wrap | `src/Hooks/DllHooks/Gdi32.cpp:36` | not yet migrated |  |
 
 ## imagehlp { #imagehlp }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `MapFileAndCheckSumA` | wrap | `src/Hooks/DllHooks/Imagehlp.cpp:69` | snapshot state |  |
+| `MapFileAndCheckSumA` | wrap | `src/Hooks/DllHooks/Imagehlp.cpp:72` | snapshot state |  |
 
 ## inseng { #inseng }
 
@@ -316,565 +316,565 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `JsParseScript` | wrap | `src/Hooks/DllHooks/Jscript9.cpp:15` | not yet migrated |  |
-| `JsRunScript` | wrap | `src/Hooks/DllHooks/Jscript9.cpp:40` | not yet migrated |  |
+| `JsParseScript` | wrap | `src/Hooks/DllHooks/Jscript9.cpp:14` | not yet migrated |  |
+| `JsRunScript` | wrap | `src/Hooks/DllHooks/Jscript9.cpp:39` | not yet migrated |  |
 
 ## kernel32 { #kernel32 }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `AddVectoredContinueHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:15` | snapshot state |  |
-| `AddVectoredExceptionHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:41` | snapshot state |  |
-| `AppPolicyGetProcessTerminationMethod` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:67` | snapshot state |  |
-| `AppPolicyGetShowDeveloperDiagnostic` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:97` | snapshot state |  |
-| `AppPolicyGetThreadInitializationType` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:127` | snapshot state |  |
-| `AppPolicyGetWindowingModel` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:158` | snapshot state |  |
+| `AddVectoredContinueHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:14` | snapshot state |  |
+| `AddVectoredExceptionHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:40` | snapshot state |  |
+| `AppPolicyGetProcessTerminationMethod` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:66` | snapshot state |  |
+| `AppPolicyGetShowDeveloperDiagnostic` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:96` | snapshot state |  |
+| `AppPolicyGetThreadInitializationType` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:126` | snapshot state |  |
+| `AppPolicyGetWindowingModel` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:157` | snapshot state |  |
 | `AreFileApisANSI` | edit | `hooks/kernel32_1.lua` |  |  |
-| `CheckRemoteDebuggerPresent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4662` | snapshot state |  |
-| `CloseHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:191` | snapshot state |  |
-| `ConnectNamedPipe` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:241` | snapshot state |  |
-| `CopyFile2` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:344` | snapshot state |  |
-| `CopyFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:268` | snapshot state |  |
-| `CopyFileExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:302` | snapshot state |  |
-| `CopyFileExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:323` | snapshot state |  |
-| `CopyFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:285` | snapshot state |  |
-| `CreateDirectoryA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:370` | snapshot state |  |
-| `CreateDirectoryExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:400` | snapshot state |  |
-| `CreateDirectoryW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:385` | snapshot state |  |
-| `CreateEventA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7453` | snapshot state |  |
-| `CreateEventW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7475` | snapshot state |  |
-| `CreateFile2` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:621` | snapshot state |  |
-| `CreateFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:418` | snapshot state |  |
-| `CreateFileMappingA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:492` | snapshot state |  |
-| `CreateFileMappingW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:555` | snapshot state |  |
-| `CreateFileTransactedA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:647` | snapshot state |  |
-| `CreateFileTransactedW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:669` | snapshot state |  |
-| `CreateFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:689` | snapshot state |  |
-| `CreateMemoryResourceNotification` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7274` | snapshot state |  |
-| `CreateMutexA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7298` | snapshot state |  |
-| `CreateMutexExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7340` | snapshot state |  |
-| `CreateMutexW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7319` | snapshot state |  |
-| `CreateNamedPipeA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:763` | snapshot state |  |
-| `CreatePipe` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:819` | snapshot state |  |
-| `CreateProcessA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:892` | snapshot state |  |
-| `CreateProcessAsUserA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:973` | snapshot state |  |
-| `CreateProcessInternal` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1000` | snapshot state |  |
-| `CreateProcessInternalW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1000` | snapshot state |  |
-| `CreateProcessW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1030` | snapshot state |  |
-| `CreateProcessWithTokenW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1648` | snapshot state |  |
-| `CreateRemoteThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1428` | snapshot state |  |
-| `CreateRemoteThreadEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8801` | snapshot state |  |
-| `CreateSemaphoreA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7610` | snapshot state |  |
-| `CreateSemaphoreW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7632` | snapshot state |  |
-| `CreateThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1459` | snapshot state |  |
-| `CreateTimerQueueTimer` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8045` | snapshot state |  |
-| `CreateToolhelp32Snapshot` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4999` | snapshot state |  |
-| `CreateWaitableTimerA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8063` | snapshot state |  |
-| `CreateWaitableTimerExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8063` | snapshot state |  |
-| `CreateWaitableTimerExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8063` | snapshot state |  |
-| `CreateWaitableTimerW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8063` | snapshot state |  |
-| `DebugActiveProcessStop` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1101` | snapshot state |  |
+| `CheckRemoteDebuggerPresent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4656` | snapshot state |  |
+| `CloseHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:189` | snapshot state |  |
+| `ConnectNamedPipe` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:239` | snapshot state |  |
+| `CopyFile2` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:342` | snapshot state |  |
+| `CopyFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:266` | snapshot state |  |
+| `CopyFileExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:300` | snapshot state |  |
+| `CopyFileExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:321` | snapshot state |  |
+| `CopyFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:283` | snapshot state |  |
+| `CreateDirectoryA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:368` | snapshot state |  |
+| `CreateDirectoryExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:398` | snapshot state |  |
+| `CreateDirectoryW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:383` | snapshot state |  |
+| `CreateEventA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7457` | snapshot state |  |
+| `CreateEventW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7479` | snapshot state |  |
+| `CreateFile2` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:619` | snapshot state |  |
+| `CreateFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:416` | snapshot state |  |
+| `CreateFileMappingA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:490` | snapshot state |  |
+| `CreateFileMappingW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:553` | snapshot state |  |
+| `CreateFileTransactedA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:645` | snapshot state |  |
+| `CreateFileTransactedW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:667` | snapshot state |  |
+| `CreateFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:687` | snapshot state |  |
+| `CreateMemoryResourceNotification` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7278` | snapshot state |  |
+| `CreateMutexA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7302` | snapshot state |  |
+| `CreateMutexExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7344` | snapshot state |  |
+| `CreateMutexW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7323` | snapshot state |  |
+| `CreateNamedPipeA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:761` | snapshot state |  |
+| `CreatePipe` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:817` | snapshot state |  |
+| `CreateProcessA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:885` | snapshot state |  |
+| `CreateProcessAsUserA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:963` | snapshot state |  |
+| `CreateProcessInternal` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:987` | snapshot state |  |
+| `CreateProcessInternalW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:987` | snapshot state |  |
+| `CreateProcessW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1012` | snapshot state |  |
+| `CreateProcessWithTokenW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1638` | snapshot state |  |
+| `CreateRemoteThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1404` | snapshot state |  |
+| `CreateRemoteThreadEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8805` | snapshot state |  |
+| `CreateSemaphoreA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7614` | snapshot state |  |
+| `CreateSemaphoreW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7636` | snapshot state |  |
+| `CreateThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1435` | snapshot state |  |
+| `CreateTimerQueueTimer` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8049` | snapshot state |  |
+| `CreateToolhelp32Snapshot` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5009` | snapshot state |  |
+| `CreateWaitableTimerA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8067` | snapshot state |  |
+| `CreateWaitableTimerExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8067` | snapshot state |  |
+| `CreateWaitableTimerExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8067` | snapshot state |  |
+| `CreateWaitableTimerW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8067` | snapshot state |  |
+| `DebugActiveProcessStop` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1083` | snapshot state |  |
 | `DecodePointer` | edit | `hooks/kernel32_1.lua` |  |  |
 | `DecryptFileA` | edit | `hooks/kernel32_1.lua` |  |  |
 | `DecryptFileW` | edit | `hooks/kernel32_1.lua` |  |  |
-| `DeleteFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1523` | snapshot state |  |
-| `DeleteFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1537` | snapshot state |  |
-| `DeviceIoControl` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1551` | snapshot state |  |
-| `DisableThreadLibraryCalls` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2180` | snapshot state |  |
-| `DisconnectNamedPipe` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1577` | snapshot state |  |
-| `DuplicateHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1601` | snapshot state |  |
+| `DeleteFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1498` | snapshot state |  |
+| `DeleteFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1512` | snapshot state |  |
+| `DeviceIoControl` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1526` | snapshot state |  |
+| `DisableThreadLibraryCalls` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2149` | snapshot state |  |
+| `DisconnectNamedPipe` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1552` | snapshot state |  |
+| `DuplicateHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1576` | snapshot state |  |
 | `EncodePointer` | edit | `hooks/kernel32_1.lua` |  |  |
 | `EncryptFileA` | edit | `hooks/kernel32_1.lua` |  |  |
 | `EncryptFileW` | edit | `hooks/kernel32_1.lua` |  |  |
 | `EnumCalendarInfoA` | edit | `hooks/kernel32_1.lua` |  |  |
 | `EnumCalendarInfoW` | edit | `hooks/kernel32_1.lua` |  |  |
-| `EnumDeviceDrivers` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2208` | snapshot state |  |
-| `EnumProcesses` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5327` | snapshot state |  |
-| `EnumProcessModules` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2239` | snapshot state |  |
-| `EnumProcessModulesEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2286` | snapshot state |  |
-| `EnumResourceTypesA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1118` | re-entrant, snapshot state |  |
-| `EnumResourceTypesExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1135` | re-entrant, snapshot state |  |
-| `EnumResourceTypesExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1154` | re-entrant, snapshot state |  |
+| `EnumDeviceDrivers` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2177` | snapshot state |  |
+| `EnumProcesses` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5337` | snapshot state |  |
+| `EnumProcessModules` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2208` | snapshot state |  |
+| `EnumProcessModulesEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2255` | snapshot state |  |
+| `EnumResourceTypesA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1100` | re-entrant, snapshot state |  |
+| `EnumResourceTypesExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1117` | re-entrant, snapshot state |  |
+| `EnumResourceTypesExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1136` | re-entrant, snapshot state |  |
 | `EnumSystemFirmwareTables` | edit | `hooks/kernel32_1.lua` |  |  |
 | `EnumSystemLocalesA` | edit | `hooks/kernel32_1.lua` |  |  |
 | `EnumTimeFormatsA` | edit | `hooks/kernel32_1.lua` |  |  |
 | `EnumTimeFormatsW` | edit | `hooks/kernel32_1.lua` |  |  |
-| `ExitProcess` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1685` | context switch, snapshot state |  |
-| `ExitThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1715` | not yet migrated | `hooks/kernel32_1.lua` |
-| `FindClose` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1794` | snapshot state |  |
-| `FindFirstChangeNotificationW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1761` | snapshot state |  |
-| `FindFirstFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1817` | snapshot state |  |
-| `FindFirstFileExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1847` | snapshot state |  |
-| `FindFirstFileExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1868` | snapshot state |  |
-| `FindFirstFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1832` | snapshot state |  |
-| `FindNextFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1887` | snapshot state |  |
-| `FindNextFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1900` | snapshot state |  |
-| `FindResourceA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1913` | snapshot state |  |
-| `FindResourceExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1930` | snapshot state |  |
-| `FindResourceExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1948` | snapshot state |  |
-| `FlsAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1966` | not yet migrated | `hooks/kernel32_1.lua` |
+| `ExitProcess` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1655` | context switch, snapshot state |  |
+| `ExitThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1685` | not yet migrated | `hooks/kernel32_1.lua` |
+| `FindClose` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1764` | snapshot state |  |
+| `FindFirstChangeNotificationW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1731` | snapshot state |  |
+| `FindFirstFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1787` | snapshot state |  |
+| `FindFirstFileExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1817` | snapshot state |  |
+| `FindFirstFileExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1838` | snapshot state |  |
+| `FindFirstFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1802` | snapshot state |  |
+| `FindNextFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1857` | snapshot state |  |
+| `FindNextFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1870` | snapshot state |  |
+| `FindResourceA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1883` | snapshot state |  |
+| `FindResourceExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1900` | snapshot state |  |
+| `FindResourceExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1918` | snapshot state |  |
+| `FlsAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1936` | not yet migrated | `hooks/kernel32_1.lua` |
 | `FlsFree` | edit | `hooks/kernel32_1.lua` |  |  |
-| `FlsGetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1984` | not yet migrated | `hooks/kernel32_1.lua` |
-| `FlsSetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2007` | snapshot state |  |
+| `FlsGetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1953` | not yet migrated | `hooks/kernel32_1.lua` |
+| `FlsSetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1976` | snapshot state |  |
 | `FlushEfsCache` | edit | `hooks/kernel32_1.lua` |  |  |
-| `FlushInstructionCache` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2033` | snapshot state |  |
-| `FormatMessageW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2049` | memory/loader, snapshot state |  |
-| `FreeEnvironmentStringsW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2155` | memory/loader, snapshot state |  |
-| `FreeLibrary` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2298` | snapshot state |  |
-| `FreeLibraryAndExitThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1739` | not yet migrated | `hooks/kernel32_1.lua` |
+| `FlushInstructionCache` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2002` | snapshot state |  |
+| `FormatMessageW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2018` | memory/loader, snapshot state |  |
+| `FreeEnvironmentStringsW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2124` | memory/loader, snapshot state |  |
+| `FreeLibrary` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2267` | snapshot state |  |
+| `FreeLibraryAndExitThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1709` | not yet migrated | `hooks/kernel32_1.lua` |
 | `GetACP` | edit | `hooks/kernel32_1.lua` |  |  |
-| `GetCommandLineA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2348` | snapshot state |  |
-| `GetCommandLineW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2373` | snapshot state |  |
-| `GetComputerNameA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5336` | snapshot state |  |
-| `GetComputerNameExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5354` | snapshot state |  |
-| `GetComputerNameW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5345` | snapshot state |  |
-| `GetConsoleMode` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2431` | snapshot state |  |
+| `GetCommandLineA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2316` | snapshot state |  |
+| `GetCommandLineW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2341` | snapshot state |  |
+| `GetComputerNameA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5346` | snapshot state |  |
+| `GetComputerNameExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5364` | snapshot state |  |
+| `GetComputerNameW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5355` | snapshot state |  |
+| `GetConsoleMode` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2399` | snapshot state |  |
 | `GetConsoleOutputCP` | edit | `hooks/kernel32_1.lua` |  |  |
-| `GetCPInfo` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2401` | snapshot state |  |
+| `GetCPInfo` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2369` | snapshot state |  |
 | `GetCurrentProcess` | edit | `hooks/kernel32_1.lua` |  |  |
-| `GetCurrentProcessId` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2448` | not yet migrated | `hooks/kernel32_1.lua` |
+| `GetCurrentProcessId` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2414` | not yet migrated | `hooks/kernel32_1.lua` |
 | `GetCurrentThread` | edit | `hooks/kernel32_1.lua` |  |  |
-| `GetCurrentThreadId` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2462` | not yet migrated | `hooks/kernel32_1.lua` |
+| `GetCurrentThreadId` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2427` | not yet migrated | `hooks/kernel32_1.lua` |
 | `GetDiskFreeSpaceA` | edit | `hooks/kernel32_1.lua` |  |  |
-| `GetDiskFreeSpaceExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5399` | not yet migrated |  |
-| `GetDiskFreeSpaceExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5408` | not yet migrated |  |
-| `GetDiskFreeSpaceW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5390` | not yet migrated |  |
-| `GetDriveTypeA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5417` | not yet migrated |  |
-| `GetEnabledXStateFeatures` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2475` | not yet migrated |  |
-| `GetEnvironmentStrings` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2500` | memory/loader, snapshot state |  |
-| `GetEnvironmentStringsA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2500` | memory/loader, snapshot state |  |
-| `GetEnvironmentStringsW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2512` | memory/loader, snapshot state |  |
-| `GetEnvironmentVariableA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:211` | snapshot state |  |
-| `GetEnvironmentVariableW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:226` | snapshot state |  |
-| `GetExitCodeProcess` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2524` | snapshot state |  |
-| `GetExitCodeThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2553` | snapshot state |  |
-| `GetFileAttributesA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2582` | snapshot state |  |
-| `GetFileAttributesExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2596` | snapshot state |  |
-| `GetFileAttributesExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2612` | snapshot state |  |
-| `GetFileAttributesW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2628` | snapshot state |  |
-| `GetFileSizeEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2642` | snapshot state |  |
-| `GetFileTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2680` | snapshot state |  |
-| `GetFileType` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2713` | snapshot state |  |
-| `GetFullPathNameW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2774` | not yet migrated |  |
-| `GetLastError` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2827` | snapshot state |  |
-| `GetLocalTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5439` | not yet migrated |  |
-| `GetLogicalDrives` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5470` | not yet migrated |  |
-| `GetLogicalProcessorInformation` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2838` | snapshot state |  |
-| `GetLogicalProcessorInformationEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5484` | snapshot state |  |
-| `GetModuleBaseNameA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2939` | snapshot state |  |
-| `GetModuleFileNameA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2978` | snapshot state |  |
-| `GetModuleFileNameExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3018` | snapshot state |  |
-| `GetModuleFileNameW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3055` | snapshot state |  |
-| `GetModuleHandleA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3130` | snapshot state |  |
-| `GetModuleHandleExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3148` | snapshot state |  |
-| `GetModuleHandleExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3167` | snapshot state |  |
-| `GetModuleHandleW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3186` | snapshot state |  |
-| `GetNativeSystemInfo` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1175` | not yet migrated |  |
-| `GetNumaHighestNodeNumber` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3204` | snapshot state |  |
-| `GetPhysicallyInstalledSystemMemory` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1187` | not yet migrated |  |
-| `GetProcAddress` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3227` | snapshot state |  |
-| `GetProcessAffinityMask` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3266` | snapshot state |  |
-| `GetProcessGroupAffinity` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3293` | snapshot state |  |
-| `GetProcessHeap` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3322` | snapshot state |  |
-| `GetProcessHeaps` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9092` | memory/loader, snapshot state |  |
-| `GetProcessId` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1204` | snapshot state |  |
-| `GetProcessIdOfThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1222` | snapshot state |  |
-| `GetStartupInfoW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3346` | snapshot state |  |
-| `GetStdHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3378` | snapshot state |  |
-| `GetStringTypeW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3407` | snapshot state |  |
-| `GetSystemDefaultLangID` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1243` | not yet migrated |  |
-| `GetSystemDefaultLangId` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1243` | not yet migrated |  |
-| `GetSystemDirectoryA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3498` | snapshot state |  |
-| `GetSystemDirectoryW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3535` | snapshot state |  |
-| `GetSystemFirmwareTable` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1256` | snapshot state |  |
-| `GetSystemInfo` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3580` | not yet migrated |  |
-| `GetSystemTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1275` | not yet migrated |  |
-| `GetSystemTimeAsFileTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3622` | not yet migrated |  |
-| `GetTempFileNameA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3683` | snapshot state |  |
-| `GetTempPath2W` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3647` | snapshot state |  |
-| `GetTempPathA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3735` | snapshot state |  |
-| `GetTempPathW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3765` | snapshot state |  |
-| `GetThreadContext` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3801` | snapshot state |  |
-| `GetThreadId` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1305` | snapshot state |  |
-| `GetThreadInformation` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9113` | not yet migrated |  |
-| `GetThreadLocale` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9130` | not yet migrated |  |
-| `GetThreadPriority` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3846` | snapshot state |  |
-| `GetTickCount` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4690` | not yet migrated |  |
-| `GetTickCount64` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4706` | not yet migrated |  |
-| `GetUserDefaultLCID` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9140` | not yet migrated |  |
-| `GetVersionExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5562` | snapshot state |  |
+| `GetDiskFreeSpaceExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5408` | not yet migrated |  |
+| `GetDiskFreeSpaceExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5417` | not yet migrated |  |
+| `GetDiskFreeSpaceW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5399` | not yet migrated |  |
+| `GetDriveTypeA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5426` | not yet migrated |  |
+| `GetEnabledXStateFeatures` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2440` | not yet migrated |  |
+| `GetEnvironmentStrings` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2465` | memory/loader, snapshot state |  |
+| `GetEnvironmentStringsA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2465` | memory/loader, snapshot state |  |
+| `GetEnvironmentStringsW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2477` | memory/loader, snapshot state |  |
+| `GetEnvironmentVariableA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:209` | snapshot state |  |
+| `GetEnvironmentVariableW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:224` | snapshot state |  |
+| `GetExitCodeProcess` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2489` | snapshot state |  |
+| `GetExitCodeThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2518` | snapshot state |  |
+| `GetFileAttributesA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2547` | snapshot state |  |
+| `GetFileAttributesExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2561` | snapshot state |  |
+| `GetFileAttributesExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2577` | snapshot state |  |
+| `GetFileAttributesW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2593` | snapshot state |  |
+| `GetFileSizeEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2607` | snapshot state |  |
+| `GetFileTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2645` | snapshot state |  |
+| `GetFileType` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2678` | snapshot state |  |
+| `GetFullPathNameW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2739` | not yet migrated |  |
+| `GetLastError` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2792` | snapshot state |  |
+| `GetLocalTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5448` | not yet migrated |  |
+| `GetLogicalDrives` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5479` | not yet migrated |  |
+| `GetLogicalProcessorInformation` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2803` | snapshot state |  |
+| `GetLogicalProcessorInformationEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5493` | snapshot state |  |
+| `GetModuleBaseNameA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2904` | snapshot state |  |
+| `GetModuleFileNameA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2943` | snapshot state |  |
+| `GetModuleFileNameExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2983` | snapshot state |  |
+| `GetModuleFileNameW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3020` | snapshot state |  |
+| `GetModuleHandleA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3100` | snapshot state |  |
+| `GetModuleHandleExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3118` | snapshot state |  |
+| `GetModuleHandleExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3137` | snapshot state |  |
+| `GetModuleHandleW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3156` | snapshot state |  |
+| `GetNativeSystemInfo` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1155` | not yet migrated |  |
+| `GetNumaHighestNodeNumber` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3174` | snapshot state |  |
+| `GetPhysicallyInstalledSystemMemory` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1167` | not yet migrated |  |
+| `GetProcAddress` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3197` | snapshot state |  |
+| `GetProcessAffinityMask` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3241` | snapshot state |  |
+| `GetProcessGroupAffinity` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3268` | snapshot state |  |
+| `GetProcessHeap` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3297` | snapshot state |  |
+| `GetProcessHeaps` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9091` | memory/loader, snapshot state |  |
+| `GetProcessId` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1184` | snapshot state |  |
+| `GetProcessIdOfThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1202` | snapshot state |  |
+| `GetStartupInfoW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3321` | snapshot state |  |
+| `GetStdHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3353` | snapshot state |  |
+| `GetStringTypeW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3382` | snapshot state |  |
+| `GetSystemDefaultLangID` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1223` | not yet migrated |  |
+| `GetSystemDefaultLangId` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1223` | not yet migrated |  |
+| `GetSystemDirectoryA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3477` | snapshot state |  |
+| `GetSystemDirectoryW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3514` | snapshot state |  |
+| `GetSystemFirmwareTable` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1236` | snapshot state |  |
+| `GetSystemInfo` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3559` | not yet migrated |  |
+| `GetSystemTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1255` | not yet migrated |  |
+| `GetSystemTimeAsFileTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3601` | not yet migrated |  |
+| `GetTempFileNameA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3662` | snapshot state |  |
+| `GetTempPath2W` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3626` | snapshot state |  |
+| `GetTempPathA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3714` | snapshot state |  |
+| `GetTempPathW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3744` | snapshot state |  |
+| `GetThreadContext` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3780` | snapshot state |  |
+| `GetThreadId` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1285` | snapshot state |  |
+| `GetThreadInformation` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9112` | not yet migrated |  |
+| `GetThreadLocale` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9129` | not yet migrated |  |
+| `GetThreadPriority` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3825` | snapshot state |  |
+| `GetTickCount` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4683` | not yet migrated |  |
+| `GetTickCount64` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4699` | not yet migrated |  |
+| `GetUserDefaultLCID` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9139` | not yet migrated |  |
+| `GetVersionExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5571` | snapshot state |  |
 | `GetVersionExW` | edit | `hooks/kernel32_1.lua` |  |  |
-| `GetVolumeInformationA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3958` | snapshot state |  |
-| `GetVolumeInformationByHandleW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9150` | not yet migrated |  |
-| `GetVolumeInformationW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4067` | snapshot state |  |
-| `GetVolumeNameForVolumeMountPointW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9178` | snapshot state |  |
-| `GetWindowsDirectoryA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4191` | snapshot state |  |
-| `GetWindowsDirectoryW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4225` | snapshot state |  |
-| `GetWriteWatch` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9203` | not yet migrated |  |
-| `GlobalAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8824` | memory/loader, snapshot state |  |
-| `GlobalMemoryStatus` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9222` | not yet migrated |  |
-| `GlobalMemoryStatusEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4265` | snapshot state |  |
-| `HeapAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4319` | memory/loader |  |
-| `HeapCreate` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4359` | memory/loader, snapshot state |  |
-| `HeapDestroy` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4410` | memory/loader, snapshot state |  |
-| `HeapFree` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4430` | memory/loader |  |
-| `HeapReAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8858` | memory/loader |  |
-| `HeapSetInformation` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4448` | memory/loader, snapshot state |  |
-| `HeapValidate` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4490` | not yet migrated |  |
+| `GetVolumeInformationA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3942` | snapshot state |  |
+| `GetVolumeInformationByHandleW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9149` | not yet migrated |  |
+| `GetVolumeInformationW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4051` | snapshot state |  |
+| `GetVolumeNameForVolumeMountPointW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9177` | snapshot state |  |
+| `GetWindowsDirectoryA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4175` | snapshot state |  |
+| `GetWindowsDirectoryW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4209` | snapshot state |  |
+| `GetWriteWatch` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9202` | not yet migrated |  |
+| `GlobalAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8828` | memory/loader, snapshot state |  |
+| `GlobalMemoryStatus` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9221` | not yet migrated |  |
+| `GlobalMemoryStatusEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4249` | snapshot state |  |
+| `HeapAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4303` | memory/loader |  |
+| `HeapCreate` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4343` | memory/loader, snapshot state |  |
+| `HeapDestroy` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4394` | memory/loader, snapshot state |  |
+| `HeapFree` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4414` | memory/loader |  |
+| `HeapReAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8862` | memory/loader |  |
+| `HeapSetInformation` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4432` | memory/loader, snapshot state |  |
+| `HeapValidate` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4474` | not yet migrated |  |
 | `IcmpSendEcho` | edit | `hooks/iphlpapi.lua` |  |  |
 | `InitializeCriticalSectionAndSpinCount` | edit | `hooks/kernel32_1.lua` |  |  |
-| `InitializeCriticalSectionEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4505` | snapshot state |  |
-| `IsDebuggerPresent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4539` | snapshot state |  |
-| `IsProcessInJob` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4597` | snapshot state |  |
-| `IsProcessorFeaturePresent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4622` | not yet migrated |  |
-| `IsThreadAFiber` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4636` | not yet migrated |  |
-| `IsValidCodePage` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5667` | not yet migrated |  |
-| `IsWoW64Process` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5612` | not yet migrated |  |
+| `InitializeCriticalSectionEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4489` | snapshot state |  |
+| `IsDebuggerPresent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4523` | snapshot state |  |
+| `IsProcessInJob` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4591` | snapshot state |  |
+| `IsProcessorFeaturePresent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4616` | not yet migrated |  |
+| `IsThreadAFiber` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4630` | not yet migrated |  |
+| `IsValidCodePage` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5673` | not yet migrated |  |
+| `IsWoW64Process` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5619` | not yet migrated |  |
 | `LCMapStringW` | edit | `hooks/kernel32_1.lua` |  |  |
-| `LoadLibraryA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5727` | memory/loader, snapshot state |  |
-| `LoadLibraryExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5747` | memory/loader, snapshot state |  |
-| `LoadLibraryExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5769` | memory/loader, snapshot state |  |
-| `LoadLibraryW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5793` | memory/loader, snapshot state |  |
-| `LoadResource` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5814` | snapshot state |  |
-| `LocalAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8904` | memory/loader, snapshot state |  |
-| `LocalFree` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5858` | memory/loader, snapshot state |  |
-| `LocateXStateFeature` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5884` | not yet migrated |  |
-| `LockResource` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5843` | not yet migrated |  |
-| `lstrcatA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9251` | not yet migrated |  |
-| `lstrcmpiA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9275` | not yet migrated |  |
-| `lstrcpynA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9297` | not yet migrated |  |
-| `lstrlenA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5920` | not yet migrated |  |
-| `MapViewOfFile` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6036` | memory/loader, snapshot state |  |
-| `MapViewOfFile2` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6011` | memory/loader, snapshot state |  |
-| `MapViewOfFile3` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5939` | memory/loader, snapshot state |  |
-| `MapViewOfFileEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6011` | memory/loader, snapshot state |  |
-| `Module32First` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5631` | snapshot state |  |
-| `Module32FirstW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5640` | snapshot state |  |
-| `Module32Next` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5649` | snapshot state |  |
-| `Module32NextW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5658` | snapshot state |  |
-| `MoveFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6060` | snapshot state |  |
-| `MoveFileExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6076` | snapshot state |  |
-| `MoveFileExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6093` | snapshot state |  |
-| `MoveFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6110` | snapshot state |  |
-| `MoveFileWithProgressTransactedW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6145` | snapshot state |  |
-| `MoveFileWithProgressW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6126` | snapshot state |  |
-| `MultiByteToWideChar` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6166` | snapshot state |  |
-| `OpenEventA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7576` | snapshot state |  |
-| `OpenEventW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7593` | snapshot state |  |
-| `OpenFileMappingA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7427` | snapshot state |  |
-| `OpenMutexA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7393` | snapshot state |  |
-| `OpenMutexW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7410` | snapshot state |  |
-| `OpenProcess` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6305` | snapshot state |  |
-| `OpenSemaphoreA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7689` | snapshot state |  |
-| `OpenSemaphoreW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7706` | snapshot state |  |
-| `OpenThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1325` | snapshot state |  |
-| `OpenThreadToken` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:295` | snapshot state |  |
-| `OutputDebugStringA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6333` | not yet migrated |  |
-| `OutputDebugStringW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6345` | not yet migrated |  |
-| `PeekNamedPipe` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:856` | snapshot state |  |
-| `Process32First` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5172` | snapshot state |  |
-| `Process32FirstW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5094` | snapshot state |  |
-| `Process32Next` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5216` | snapshot state |  |
-| `Process32NextW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5138` | snapshot state |  |
-| `PulseEvent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7555` | snapshot state |  |
-| `QueryInformationJobObject` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6386` | snapshot state |  |
-| `QueryPerformanceCounter` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6405` | snapshot state |  |
-| `QueryPerformanceFrequency` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6428` | not yet migrated |  |
-| `QueueUserAPC` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7979` | snapshot state |  |
-| `RaiseException` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6445` | unwinding, context switch, snapshot state |  |
-| `ReadConsoleA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8312` | context switch, blocking, snapshot state |  |
-| `ReadConsoleW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8338` | context switch, blocking, snapshot state |  |
-| `ReadFile` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6500` | context switch, blocking, snapshot state |  |
-| `ReadProcessMemory` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8938` | snapshot state |  |
-| `ReleaseMutex` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7364` | snapshot state |  |
-| `ReleaseSemaphore` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7654` | snapshot state |  |
-| `RemoveDirectoryA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6585` | snapshot state |  |
-| `RemoveDirectoryW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6599` | snapshot state |  |
-| `RemoveVectoredContinueHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6613` | snapshot state |  |
-| `RemoveVectoredExceptionHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6636` | snapshot state |  |
-| `ResetEvent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7533` | snapshot state |  |
-| `ResumeThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7952` | snapshot state |  |
-| `SearchPathA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9323` | snapshot state |  |
-| `SetConsoleCtrlHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7497` | not yet migrated |  |
-| `SetEnvironmentVariableA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9364` | snapshot state |  |
-| `SetErrorMode` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9388` | snapshot state |  |
-| `SetEvent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7511` | snapshot state |  |
-| `SetFileAttributesA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8507` | snapshot state |  |
-| `SetFileAttributesW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8522` | snapshot state |  |
-| `SetFileInformationByHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8537` | snapshot state |  |
-| `SetFilePointer` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8641` | snapshot state |  |
-| `SetFilePointerEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8712` | snapshot state |  |
-| `SetFileTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8605` | snapshot state |  |
-| `SetLastError` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6659` | snapshot state |  |
-| `SetProcessDEPPolicy` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8977` | not yet migrated |  |
-| `SetPropA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9403` | not yet migrated |  |
-| `SetStdHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6673` | snapshot state |  |
-| `SetThreadContext` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6700` | context switch, snapshot state |  |
-| `SetThreadErrorMode` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6747` | snapshot state |  |
-| `SetThreadPriority` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6778` | snapshot state |  |
-| `SetThreadStackGuarantee` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7797` | snapshot state |  |
-| `SetTimer` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8080` | not yet migrated |  |
-| `SetUnhandledExceptionFilter` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6803` | snapshot state |  |
-| `SetWaitableTimer` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8098` | not yet migrated |  |
-| `SetWinEventHook` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6818` | not yet migrated |  |
-| `SizeOfResource` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7819` | snapshot state |  |
-| `SizeofResource` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7819` | snapshot state |  |
-| `Sleep` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8030` | not yet migrated |  |
-| `SleepEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8112` | re-entrant |  |
-| `SuspendThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7723` | blocking, snapshot state |  |
-| `SwitchToThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9419` | not yet migrated |  |
-| `SystemTimeToTzSpecificLocalTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1350` | not yet migrated |  |
-| `TerminateProcess` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7754` | context switch, snapshot state |  |
-| `TerminateThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1372` | snapshot state |  |
-| `Thread32First` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5250` | snapshot state |  |
-| `Thread32Next` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5293` | snapshot state |  |
-| `TlsAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7845` | snapshot state |  |
-| `TlsFree` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7867` | snapshot state |  |
-| `TlsGetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7892` | snapshot state |  |
-| `TlsSetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7919` | snapshot state |  |
-| `Toolhelp32ReadProcessMemory` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8994` | not yet migrated |  |
-| `UnhandledExceptionFilter` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6836` | re-entrant, snapshot state |  |
-| `UnmapViewOfFile` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6860` | not yet migrated |  |
-| `UpdateProcThreadAttribute` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9431` | not yet migrated |  |
-| `VerifyVersionInfoW` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1523` | snapshot state |  |
-| `VirtualAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7020` | memory/loader, snapshot state |  |
-| `VirtualAlloc2` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6902` | memory/loader, snapshot state |  |
-| `VirtualAlloc2FromApp` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6902` | memory/loader, snapshot state |  |
-| `VirtualAllocEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6988` | memory/loader, snapshot state |  |
-| `VirtualAllocExNuma` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9025` | memory/loader, snapshot state |  |
-| `VirtualAllocFromApp` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7020` | memory/loader, snapshot state |  |
-| `VirtualFree` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7050` | memory/loader, snapshot state |  |
-| `VirtualFreeEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9053` | memory/loader, snapshot state |  |
-| `VirtualProtect` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7117` | memory/loader, snapshot state |  |
-| `VirtualProtectEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7072` | memory/loader, snapshot state |  |
-| `VirtualProtectFromApp` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7117` | memory/loader, snapshot state |  |
-| `VirtualQuery` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7159` | snapshot state |  |
-| `VirtualQueryEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7177` | snapshot state |  |
-| `WaitForDebugEvent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7197` | snapshot state |  |
-| `WaitForMultipleObjects` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7243` | re-entrant, blocking, snapshot state | `hooks/wrap_waits.lua` |
-| `WaitForMultipleObjectsEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7258` | re-entrant, blocking, snapshot state | `hooks/wrap_waits.lua` |
-| `WaitForSingleObject` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7216` | re-entrant, blocking, snapshot state | `hooks/wrap_waits.lua` |
-| `WaitForSingleObjectEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7229` | re-entrant, blocking, snapshot state | `hooks/wrap_waits.lua` |
-| `WerRegisterRuntimeExceptionModule` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8133` | not yet migrated |  |
-| `WideCharToMultiByte` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8151` | snapshot state |  |
-| `WinExec` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1406` | not yet migrated |  |
-| `Wow64SetThreadContext` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9070` | not yet migrated |  |
-| `WriteConsoleA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9443` | snapshot state |  |
-| `WriteConsoleW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8368` | snapshot state |  |
-| `WriteFile` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8414` | snapshot state |  |
-| `WriteProcessMemory` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8764` | snapshot state |  |
+| `LoadLibraryA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5733` | memory/loader, snapshot state |  |
+| `LoadLibraryExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5753` | memory/loader, snapshot state |  |
+| `LoadLibraryExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5775` | memory/loader, snapshot state |  |
+| `LoadLibraryW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5799` | memory/loader, snapshot state |  |
+| `LoadResource` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5820` | snapshot state |  |
+| `LocalAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8908` | memory/loader, snapshot state |  |
+| `LocalFree` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5864` | memory/loader, snapshot state |  |
+| `LocateXStateFeature` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5890` | not yet migrated |  |
+| `LockResource` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5849` | not yet migrated |  |
+| `lstrcatA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9250` | not yet migrated |  |
+| `lstrcmpiA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9274` | not yet migrated |  |
+| `lstrcpynA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9296` | not yet migrated |  |
+| `lstrlenA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5926` | not yet migrated |  |
+| `MapViewOfFile` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6042` | memory/loader, snapshot state |  |
+| `MapViewOfFile2` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6017` | memory/loader, snapshot state |  |
+| `MapViewOfFile3` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5945` | memory/loader, snapshot state |  |
+| `MapViewOfFileEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6017` | memory/loader, snapshot state |  |
+| `Module32First` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5637` | snapshot state |  |
+| `Module32FirstW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5646` | snapshot state |  |
+| `Module32Next` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5655` | snapshot state |  |
+| `Module32NextW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5664` | snapshot state |  |
+| `MoveFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6066` | snapshot state |  |
+| `MoveFileExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6082` | snapshot state |  |
+| `MoveFileExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6099` | snapshot state |  |
+| `MoveFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6116` | snapshot state |  |
+| `MoveFileWithProgressTransactedW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6151` | snapshot state |  |
+| `MoveFileWithProgressW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6132` | snapshot state |  |
+| `MultiByteToWideChar` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6172` | snapshot state |  |
+| `OpenEventA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7580` | snapshot state |  |
+| `OpenEventW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7597` | snapshot state |  |
+| `OpenFileMappingA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7431` | snapshot state |  |
+| `OpenMutexA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7397` | snapshot state |  |
+| `OpenMutexW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7414` | snapshot state |  |
+| `OpenProcess` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6311` | snapshot state |  |
+| `OpenSemaphoreA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7693` | snapshot state |  |
+| `OpenSemaphoreW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7710` | snapshot state |  |
+| `OpenThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1305` | snapshot state |  |
+| `OpenThreadToken` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:293` | snapshot state |  |
+| `OutputDebugStringA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6339` | not yet migrated |  |
+| `OutputDebugStringW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6351` | not yet migrated |  |
+| `PeekNamedPipe` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:854` | snapshot state |  |
+| `Process32First` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5182` | snapshot state |  |
+| `Process32FirstW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5104` | snapshot state |  |
+| `Process32Next` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5226` | snapshot state |  |
+| `Process32NextW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5148` | snapshot state |  |
+| `PulseEvent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7559` | snapshot state |  |
+| `QueryInformationJobObject` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6392` | snapshot state |  |
+| `QueryPerformanceCounter` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6411` | snapshot state |  |
+| `QueryPerformanceFrequency` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6434` | not yet migrated |  |
+| `QueueUserAPC` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7983` | snapshot state |  |
+| `RaiseException` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6451` | unwinding, context switch, snapshot state |  |
+| `ReadConsoleA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8316` | context switch, blocking, snapshot state |  |
+| `ReadConsoleW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8342` | context switch, blocking, snapshot state |  |
+| `ReadFile` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6506` | context switch, blocking, snapshot state |  |
+| `ReadProcessMemory` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8942` | snapshot state |  |
+| `ReleaseMutex` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7368` | snapshot state |  |
+| `ReleaseSemaphore` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7658` | snapshot state |  |
+| `RemoveDirectoryA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6591` | snapshot state |  |
+| `RemoveDirectoryW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6605` | snapshot state |  |
+| `RemoveVectoredContinueHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6619` | snapshot state |  |
+| `RemoveVectoredExceptionHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6642` | snapshot state |  |
+| `ResetEvent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7537` | snapshot state |  |
+| `ResumeThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7956` | snapshot state |  |
+| `SearchPathA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9322` | snapshot state |  |
+| `SetConsoleCtrlHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7501` | not yet migrated |  |
+| `SetEnvironmentVariableA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9363` | snapshot state |  |
+| `SetErrorMode` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9387` | snapshot state |  |
+| `SetEvent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7515` | snapshot state |  |
+| `SetFileAttributesA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8511` | snapshot state |  |
+| `SetFileAttributesW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8526` | snapshot state |  |
+| `SetFileInformationByHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8541` | snapshot state |  |
+| `SetFilePointer` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8645` | snapshot state |  |
+| `SetFilePointerEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8716` | snapshot state |  |
+| `SetFileTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8609` | snapshot state |  |
+| `SetLastError` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6665` | snapshot state |  |
+| `SetProcessDEPPolicy` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8981` | not yet migrated |  |
+| `SetPropA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9402` | not yet migrated |  |
+| `SetStdHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6679` | snapshot state |  |
+| `SetThreadContext` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6706` | context switch, snapshot state |  |
+| `SetThreadErrorMode` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6753` | snapshot state |  |
+| `SetThreadPriority` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6784` | snapshot state |  |
+| `SetThreadStackGuarantee` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7801` | snapshot state |  |
+| `SetTimer` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8084` | not yet migrated |  |
+| `SetUnhandledExceptionFilter` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6809` | snapshot state |  |
+| `SetWaitableTimer` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8102` | not yet migrated |  |
+| `SetWinEventHook` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6824` | not yet migrated |  |
+| `SizeOfResource` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7823` | snapshot state |  |
+| `SizeofResource` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7823` | snapshot state |  |
+| `Sleep` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8034` | not yet migrated |  |
+| `SleepEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8116` | re-entrant |  |
+| `SuspendThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7727` | blocking, snapshot state |  |
+| `SwitchToThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9418` | not yet migrated |  |
+| `SystemTimeToTzSpecificLocalTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1330` | not yet migrated |  |
+| `TerminateProcess` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7758` | context switch, snapshot state |  |
+| `TerminateThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1352` | snapshot state |  |
+| `Thread32First` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5260` | snapshot state |  |
+| `Thread32Next` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5303` | snapshot state |  |
+| `TlsAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7849` | snapshot state |  |
+| `TlsFree` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7871` | snapshot state |  |
+| `TlsGetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7896` | snapshot state |  |
+| `TlsSetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7923` | snapshot state |  |
+| `Toolhelp32ReadProcessMemory` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8998` | not yet migrated |  |
+| `UnhandledExceptionFilter` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6842` | re-entrant, snapshot state |  |
+| `UnmapViewOfFile` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6866` | not yet migrated |  |
+| `UpdateProcThreadAttribute` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9430` | not yet migrated |  |
+| `VerifyVersionInfoW` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1522` | snapshot state |  |
+| `VirtualAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7026` | memory/loader, snapshot state |  |
+| `VirtualAlloc2` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6908` | memory/loader, snapshot state |  |
+| `VirtualAlloc2FromApp` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6908` | memory/loader, snapshot state |  |
+| `VirtualAllocEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6994` | memory/loader, snapshot state |  |
+| `VirtualAllocExNuma` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9029` | memory/loader, snapshot state |  |
+| `VirtualAllocFromApp` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7026` | memory/loader, snapshot state |  |
+| `VirtualFree` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7056` | memory/loader, snapshot state |  |
+| `VirtualFreeEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9057` | memory/loader, snapshot state |  |
+| `VirtualProtect` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7123` | memory/loader, snapshot state |  |
+| `VirtualProtectEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7078` | memory/loader, snapshot state |  |
+| `VirtualProtectFromApp` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7123` | memory/loader, snapshot state |  |
+| `VirtualQuery` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7165` | snapshot state |  |
+| `VirtualQueryEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7183` | snapshot state |  |
+| `WaitForDebugEvent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7203` | snapshot state |  |
+| `WaitForMultipleObjects` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7247` | re-entrant, blocking, snapshot state | `hooks/wrap_waits.lua` |
+| `WaitForMultipleObjectsEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7262` | re-entrant, blocking, snapshot state | `hooks/wrap_waits.lua` |
+| `WaitForSingleObject` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7220` | re-entrant, blocking, snapshot state | `hooks/wrap_waits.lua` |
+| `WaitForSingleObjectEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7233` | re-entrant, blocking, snapshot state | `hooks/wrap_waits.lua` |
+| `WerRegisterRuntimeExceptionModule` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8137` | not yet migrated |  |
+| `WideCharToMultiByte` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8155` | snapshot state |  |
+| `WinExec` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1382` | not yet migrated |  |
+| `Wow64SetThreadContext` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9074` | not yet migrated |  |
+| `WriteConsoleA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:9442` | snapshot state |  |
+| `WriteConsoleW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8372` | snapshot state |  |
+| `WriteFile` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8418` | snapshot state |  |
+| `WriteProcessMemory` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8768` | snapshot state |  |
 
 ## kernelbase { #kernelbase }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `AddVectoredContinueHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:15` | snapshot state |  |
-| `AddVectoredExceptionHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:41` | snapshot state |  |
-| `AppPolicyGetProcessTerminationMethod` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:67` | snapshot state |  |
-| `AppPolicyGetShowDeveloperDiagnostic` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:97` | snapshot state |  |
-| `AppPolicyGetThreadInitializationType` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:127` | snapshot state |  |
-| `AppPolicyGetWindowingModel` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:158` | snapshot state |  |
+| `AddVectoredContinueHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:14` | snapshot state |  |
+| `AddVectoredExceptionHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:40` | snapshot state |  |
+| `AppPolicyGetProcessTerminationMethod` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:66` | snapshot state |  |
+| `AppPolicyGetShowDeveloperDiagnostic` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:96` | snapshot state |  |
+| `AppPolicyGetThreadInitializationType` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:126` | snapshot state |  |
+| `AppPolicyGetWindowingModel` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:157` | snapshot state |  |
 | `AreFileApisANSI` | edit | `hooks/kernel32_1.lua` |  |  |
-| `CheckRemoteDebuggerPresent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4662` | snapshot state |  |
-| `ConnectNamedPipe` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:241` | snapshot state |  |
-| `CopyFile2` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:344` | snapshot state |  |
-| `CopyFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:268` | snapshot state |  |
-| `CopyFileExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:302` | snapshot state |  |
-| `CopyFileExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:323` | snapshot state |  |
-| `CopyFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:285` | snapshot state |  |
-| `CreateDirectoryA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:370` | snapshot state |  |
-| `CreateDirectoryExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:400` | snapshot state |  |
-| `CreateDirectoryW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:385` | snapshot state |  |
-| `CreateFile2` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:621` | snapshot state |  |
-| `CreateMemoryResourceNotification` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7274` | snapshot state |  |
-| `CreateProcessAsUserA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:973` | snapshot state |  |
-| `CreateProcessInternalW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1000` | snapshot state |  |
-| `CreateProcessW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1030` | snapshot state |  |
-| `CreateToolhelp32Snapshot` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4999` | snapshot state |  |
-| `DeleteFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1523` | snapshot state |  |
-| `DeleteFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1537` | snapshot state |  |
-| `DisableThreadLibraryCalls` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2180` | snapshot state |  |
-| `DisconnectNamedPipe` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1577` | snapshot state |  |
-| `DuplicateHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1601` | snapshot state |  |
-| `EtwEventRegister` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:67` | not yet migrated |  |
-| `EtwEventSetInformation` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:95` | not yet migrated |  |
-| `EtwEventUnregister` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:113` | not yet migrated |  |
-| `FindClose` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1794` | snapshot state |  |
-| `FindFirstFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1817` | snapshot state |  |
-| `FindFirstFileExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1847` | snapshot state |  |
-| `FindFirstFileExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1868` | snapshot state |  |
-| `FindFirstFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1832` | snapshot state |  |
-| `FindNextFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1887` | snapshot state |  |
-| `FindNextFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1900` | snapshot state |  |
-| `FlsAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1966` | not yet migrated | `hooks/kernel32_1.lua` |
+| `CheckRemoteDebuggerPresent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4656` | snapshot state |  |
+| `ConnectNamedPipe` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:239` | snapshot state |  |
+| `CopyFile2` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:342` | snapshot state |  |
+| `CopyFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:266` | snapshot state |  |
+| `CopyFileExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:300` | snapshot state |  |
+| `CopyFileExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:321` | snapshot state |  |
+| `CopyFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:283` | snapshot state |  |
+| `CreateDirectoryA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:368` | snapshot state |  |
+| `CreateDirectoryExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:398` | snapshot state |  |
+| `CreateDirectoryW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:383` | snapshot state |  |
+| `CreateFile2` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:619` | snapshot state |  |
+| `CreateMemoryResourceNotification` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7278` | snapshot state |  |
+| `CreateProcessAsUserA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:963` | snapshot state |  |
+| `CreateProcessInternalW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:987` | snapshot state |  |
+| `CreateProcessW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1012` | snapshot state |  |
+| `CreateToolhelp32Snapshot` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5009` | snapshot state |  |
+| `DeleteFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1498` | snapshot state |  |
+| `DeleteFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1512` | snapshot state |  |
+| `DisableThreadLibraryCalls` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2149` | snapshot state |  |
+| `DisconnectNamedPipe` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1552` | snapshot state |  |
+| `DuplicateHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1576` | snapshot state |  |
+| `EtwEventRegister` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:66` | not yet migrated |  |
+| `EtwEventSetInformation` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:94` | not yet migrated |  |
+| `EtwEventUnregister` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:112` | not yet migrated |  |
+| `FindClose` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1764` | snapshot state |  |
+| `FindFirstFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1787` | snapshot state |  |
+| `FindFirstFileExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1817` | snapshot state |  |
+| `FindFirstFileExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1838` | snapshot state |  |
+| `FindFirstFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1802` | snapshot state |  |
+| `FindNextFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1857` | snapshot state |  |
+| `FindNextFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1870` | snapshot state |  |
+| `FlsAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1936` | not yet migrated | `hooks/kernel32_1.lua` |
 | `FlsFree` | edit | `hooks/kernel32_1.lua` |  |  |
-| `FlsGetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1984` | not yet migrated | `hooks/kernel32_1.lua` |
-| `FlsSetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2007` | snapshot state |  |
-| `FlushInstructionCache` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2033` | snapshot state |  |
-| `FormatMessageW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2049` | memory/loader, snapshot state |  |
-| `FreeLibraryAndExitThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1739` | not yet migrated |  |
-| `GetEnabledXStateFeatures` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2475` | not yet migrated |  |
-| `GetFileAttributesA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2582` | snapshot state |  |
-| `GetFileAttributesExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2596` | snapshot state |  |
-| `GetFileAttributesExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2612` | snapshot state |  |
-| `GetFileAttributesW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2628` | snapshot state |  |
-| `GetFileSizeEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2642` | snapshot state |  |
-| `GetFileTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2680` | snapshot state |  |
-| `GetLastError` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2827` | snapshot state |  |
-| `GetLocaleInfoEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3914` | snapshot state |  |
-| `GetLogicalProcessorInformation` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2838` | snapshot state |  |
-| `GetLogicalProcessorInformationEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5484` | snapshot state |  |
-| `GetModuleHandleA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3130` | snapshot state |  |
-| `GetModuleHandleExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3148` | snapshot state |  |
-| `GetModuleHandleExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3167` | snapshot state |  |
-| `GetModuleHandleW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3186` | snapshot state |  |
-| `GetNumaHighestNodeNumber` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3204` | snapshot state |  |
-| `GetProcessAffinityMask` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3266` | snapshot state |  |
-| `GetProcessGroupAffinity` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3293` | snapshot state |  |
-| `GetProcessHeap` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3322` | snapshot state |  |
-| `GetProcessId` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1204` | snapshot state |  |
-| `GetProcessIdOfThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1222` | snapshot state |  |
-| `GetSystemInfo` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3580` | not yet migrated |  |
-| `GetTempFileNameA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3683` | snapshot state |  |
-| `GetThreadId` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1305` | snapshot state |  |
-| `GetThreadPriority` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3846` | snapshot state |  |
-| `GetTickCount` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4690` | not yet migrated |  |
-| `GetTickCount64` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4706` | not yet migrated |  |
-| `GetUserDefaultLocaleName` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3885` | snapshot state |  |
+| `FlsGetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1953` | not yet migrated | `hooks/kernel32_1.lua` |
+| `FlsSetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1976` | snapshot state |  |
+| `FlushInstructionCache` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2002` | snapshot state |  |
+| `FormatMessageW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2018` | memory/loader, snapshot state |  |
+| `FreeLibraryAndExitThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1709` | not yet migrated |  |
+| `GetEnabledXStateFeatures` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2440` | not yet migrated |  |
+| `GetFileAttributesA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2547` | snapshot state |  |
+| `GetFileAttributesExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2561` | snapshot state |  |
+| `GetFileAttributesExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2577` | snapshot state |  |
+| `GetFileAttributesW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2593` | snapshot state |  |
+| `GetFileSizeEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2607` | snapshot state |  |
+| `GetFileTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2645` | snapshot state |  |
+| `GetLastError` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2792` | snapshot state |  |
+| `GetLocaleInfoEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3898` | snapshot state |  |
+| `GetLogicalProcessorInformation` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2803` | snapshot state |  |
+| `GetLogicalProcessorInformationEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5493` | snapshot state |  |
+| `GetModuleHandleA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3100` | snapshot state |  |
+| `GetModuleHandleExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3118` | snapshot state |  |
+| `GetModuleHandleExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3137` | snapshot state |  |
+| `GetModuleHandleW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3156` | snapshot state |  |
+| `GetNumaHighestNodeNumber` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3174` | snapshot state |  |
+| `GetProcessAffinityMask` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3241` | snapshot state |  |
+| `GetProcessGroupAffinity` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3268` | snapshot state |  |
+| `GetProcessHeap` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3297` | snapshot state |  |
+| `GetProcessId` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1184` | snapshot state |  |
+| `GetProcessIdOfThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1202` | snapshot state |  |
+| `GetSystemInfo` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3559` | not yet migrated |  |
+| `GetTempFileNameA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3662` | snapshot state |  |
+| `GetThreadId` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1285` | snapshot state |  |
+| `GetThreadPriority` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3825` | snapshot state |  |
+| `GetTickCount` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4683` | not yet migrated |  |
+| `GetTickCount64` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4699` | not yet migrated |  |
+| `GetUserDefaultLocaleName` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3869` | snapshot state |  |
 | `GetVersionExW` | edit | `hooks/kernel32_1.lua` |  |  |
-| `GlobalMemoryStatusEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4265` | snapshot state |  |
-| `HeapCreate` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4359` | memory/loader, snapshot state |  |
-| `HeapDestroy` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4410` | memory/loader, snapshot state |  |
-| `HeapSetInformation` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4448` | memory/loader, snapshot state |  |
+| `GlobalMemoryStatusEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4249` | snapshot state |  |
+| `HeapCreate` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4343` | memory/loader, snapshot state |  |
+| `HeapDestroy` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4394` | memory/loader, snapshot state |  |
+| `HeapSetInformation` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4432` | memory/loader, snapshot state |  |
 | `InitializeCriticalSectionAndSpinCount` | edit | `hooks/kernel32_1.lua` |  |  |
-| `IsDebuggerPresent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4539` | snapshot state |  |
-| `IsProcessInJob` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4597` | snapshot state |  |
-| `IsProcessorFeaturePresent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4622` | not yet migrated |  |
-| `IsThreadAFiber` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4636` | not yet migrated |  |
-| `IsValidLocaleName` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4647` | not yet migrated |  |
-| `K32EnumProcesses` | wrap | `src/Hooks/DllHooks/Kernelbase.cpp:15` | snapshot state |  |
-| `LCMapStringEx` | wrap | `src/Hooks/DllHooks/Kernelbase.cpp:24` | snapshot state |  |
+| `IsDebuggerPresent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4523` | snapshot state |  |
+| `IsProcessInJob` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4591` | snapshot state |  |
+| `IsProcessorFeaturePresent` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4616` | not yet migrated |  |
+| `IsThreadAFiber` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4630` | not yet migrated |  |
+| `IsValidLocaleName` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4641` | not yet migrated |  |
+| `K32EnumProcesses` | wrap | `src/Hooks/DllHooks/Kernelbase.cpp:14` | snapshot state |  |
+| `LCMapStringEx` | wrap | `src/Hooks/DllHooks/Kernelbase.cpp:23` | snapshot state |  |
 | `LCMapStringW` | edit | `hooks/kernel32_1.lua` |  |  |
-| `LocalFree` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5858` | memory/loader, snapshot state |  |
-| `LocateXStateFeature` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5884` | not yet migrated |  |
-| `MapViewOfFile3` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5939` | memory/loader, snapshot state |  |
-| `MapViewOfFileEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6011` | memory/loader, snapshot state |  |
-| `Module32First` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5631` | snapshot state |  |
-| `Module32FirstW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5640` | snapshot state |  |
-| `Module32Next` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5649` | snapshot state |  |
-| `Module32NextW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5658` | snapshot state |  |
-| `MoveFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6060` | snapshot state |  |
-| `MoveFileExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6076` | snapshot state |  |
-| `MoveFileExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6093` | snapshot state |  |
-| `MoveFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6110` | snapshot state |  |
-| `MoveFileWithProgressTransactedW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6145` | snapshot state |  |
-| `MoveFileWithProgressW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6126` | snapshot state |  |
-| `OpenFileMappingA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7427` | snapshot state |  |
-| `OpenThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1325` | snapshot state |  |
-| `OpenThreadToken` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:295` | snapshot state |  |
-| `Process32FirstW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5094` | snapshot state |  |
-| `Process32NextW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5138` | snapshot state |  |
-| `QueryInformationJobObject` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6386` | snapshot state |  |
-| `ReadConsoleA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8312` | context switch, blocking, snapshot state |  |
-| `ReadConsoleW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8338` | context switch, blocking, snapshot state |  |
-| `ReadFile` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6500` | context switch, blocking, snapshot state |  |
-| `RemoveDirectoryA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6585` | snapshot state |  |
-| `RemoveDirectoryW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6599` | snapshot state |  |
-| `RemoveVectoredContinueHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6613` | snapshot state |  |
-| `RemoveVectoredExceptionHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6636` | snapshot state |  |
-| `SetConsoleCtrlHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7497` | not yet migrated |  |
-| `SetFileAttributesA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8507` | snapshot state |  |
-| `SetFileAttributesW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8522` | snapshot state |  |
-| `SetFileInformationByHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8537` | snapshot state |  |
-| `SetFilePointer` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8641` | snapshot state |  |
-| `SetFilePointerEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8712` | snapshot state |  |
-| `SetFileTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8605` | snapshot state |  |
-| `SetLastError` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6659` | snapshot state |  |
-| `SetThreadDescription` | wrap | `src/Hooks/DllHooks/Kernelbase.cpp:168` | not yet migrated |  |
-| `SetThreadErrorMode` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6747` | snapshot state |  |
-| `SetThreadPriority` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6778` | snapshot state |  |
-| `SetThreadStackGuarantee` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7797` | snapshot state |  |
-| `TerminateProcess` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7754` | context switch, snapshot state |  |
-| `TerminateThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1372` | snapshot state |  |
-| `TlsAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7845` | snapshot state |  |
-| `TlsFree` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7867` | snapshot state |  |
-| `TlsGetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7892` | snapshot state |  |
-| `TlsSetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7919` | snapshot state |  |
-| `UnhandledExceptionFilter` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6836` | re-entrant, snapshot state |  |
-| `VerifyVersionInfoW` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1523` | snapshot state |  |
-| `VirtualAlloc2` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6902` | memory/loader, snapshot state |  |
-| `VirtualFree` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7050` | memory/loader, snapshot state |  |
-| `VirtualQuery` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7159` | snapshot state |  |
-| `VirtualQueryEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7177` | snapshot state |  |
-| `WerRegisterRuntimeExceptionModule` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8133` | not yet migrated |  |
-| `WriteConsoleA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8414` | snapshot state |  |
-| `WriteConsoleW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8368` | snapshot state |  |
-| `WriteFile` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8414` | snapshot state |  |
-| `WriteProcessMemory` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8764` | snapshot state |  |
+| `LocalFree` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5864` | memory/loader, snapshot state |  |
+| `LocateXStateFeature` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5890` | not yet migrated |  |
+| `MapViewOfFile3` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5945` | memory/loader, snapshot state |  |
+| `MapViewOfFileEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6017` | memory/loader, snapshot state |  |
+| `Module32First` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5637` | snapshot state |  |
+| `Module32FirstW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5646` | snapshot state |  |
+| `Module32Next` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5655` | snapshot state |  |
+| `Module32NextW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5664` | snapshot state |  |
+| `MoveFileA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6066` | snapshot state |  |
+| `MoveFileExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6082` | snapshot state |  |
+| `MoveFileExW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6099` | snapshot state |  |
+| `MoveFileW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6116` | snapshot state |  |
+| `MoveFileWithProgressTransactedW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6151` | snapshot state |  |
+| `MoveFileWithProgressW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6132` | snapshot state |  |
+| `OpenFileMappingA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7431` | snapshot state |  |
+| `OpenThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1305` | snapshot state |  |
+| `OpenThreadToken` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:293` | snapshot state |  |
+| `Process32FirstW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5104` | snapshot state |  |
+| `Process32NextW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5148` | snapshot state |  |
+| `QueryInformationJobObject` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6392` | snapshot state |  |
+| `ReadConsoleA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8316` | context switch, blocking, snapshot state |  |
+| `ReadConsoleW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8342` | context switch, blocking, snapshot state |  |
+| `ReadFile` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6506` | context switch, blocking, snapshot state |  |
+| `RemoveDirectoryA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6591` | snapshot state |  |
+| `RemoveDirectoryW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6605` | snapshot state |  |
+| `RemoveVectoredContinueHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6619` | snapshot state |  |
+| `RemoveVectoredExceptionHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6642` | snapshot state |  |
+| `SetConsoleCtrlHandler` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7501` | not yet migrated |  |
+| `SetFileAttributesA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8511` | snapshot state |  |
+| `SetFileAttributesW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8526` | snapshot state |  |
+| `SetFileInformationByHandle` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8541` | snapshot state |  |
+| `SetFilePointer` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8645` | snapshot state |  |
+| `SetFilePointerEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8716` | snapshot state |  |
+| `SetFileTime` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8609` | snapshot state |  |
+| `SetLastError` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6665` | snapshot state |  |
+| `SetThreadDescription` | wrap | `src/Hooks/DllHooks/Kernelbase.cpp:167` | not yet migrated |  |
+| `SetThreadErrorMode` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6753` | snapshot state |  |
+| `SetThreadPriority` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6784` | snapshot state |  |
+| `SetThreadStackGuarantee` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7801` | snapshot state |  |
+| `TerminateProcess` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7758` | context switch, snapshot state |  |
+| `TerminateThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1352` | snapshot state |  |
+| `TlsAlloc` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7849` | snapshot state |  |
+| `TlsFree` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7871` | snapshot state |  |
+| `TlsGetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7896` | snapshot state |  |
+| `TlsSetValue` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7923` | snapshot state |  |
+| `UnhandledExceptionFilter` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6842` | re-entrant, snapshot state |  |
+| `VerifyVersionInfoW` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1522` | snapshot state |  |
+| `VirtualAlloc2` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6908` | memory/loader, snapshot state |  |
+| `VirtualFree` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7056` | memory/loader, snapshot state |  |
+| `VirtualQuery` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7165` | snapshot state |  |
+| `VirtualQueryEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:7183` | snapshot state |  |
+| `WerRegisterRuntimeExceptionModule` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8137` | not yet migrated |  |
+| `WriteConsoleA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8418` | snapshot state |  |
+| `WriteConsoleW` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8372` | snapshot state |  |
+| `WriteFile` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8418` | snapshot state |  |
+| `WriteProcessMemory` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8768` | snapshot state |  |
 
 ## mpr { #mpr }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `WNetAddConnection2A` | wrap | `src/Hooks/DllHooks/Mpr.cpp:15` | not yet migrated |  |
-| `WNetAddConnectionA` | wrap | `src/Hooks/DllHooks/Mpr.cpp:15` | not yet migrated |  |
-| `WNetCloseEnum` | wrap | `src/Hooks/DllHooks/Mpr.cpp:31` | not yet migrated |  |
-| `WNetEnumResourceA` | wrap | `src/Hooks/DllHooks/Mpr.cpp:43` | snapshot state |  |
-| `WNetGetProviderNameW` | wrap | `src/Hooks/DllHooks/Mpr.cpp:56` | not yet migrated |  |
-| `WNetOpenEnumA` | wrap | `src/Hooks/DllHooks/Mpr.cpp:68` | not yet migrated |  |
-| `WNetUseConnectionW` | wrap | `src/Hooks/DllHooks/Mpr.cpp:80` | not yet migrated |  |
+| `WNetAddConnection2A` | wrap | `src/Hooks/DllHooks/Mpr.cpp:14` | not yet migrated |  |
+| `WNetAddConnectionA` | wrap | `src/Hooks/DllHooks/Mpr.cpp:14` | not yet migrated |  |
+| `WNetCloseEnum` | wrap | `src/Hooks/DllHooks/Mpr.cpp:30` | not yet migrated |  |
+| `WNetEnumResourceA` | wrap | `src/Hooks/DllHooks/Mpr.cpp:42` | snapshot state |  |
+| `WNetGetProviderNameW` | wrap | `src/Hooks/DllHooks/Mpr.cpp:55` | not yet migrated |  |
+| `WNetOpenEnumA` | wrap | `src/Hooks/DllHooks/Mpr.cpp:67` | not yet migrated |  |
+| `WNetUseConnectionW` | wrap | `src/Hooks/DllHooks/Mpr.cpp:79` | not yet migrated |  |
 
 ## msi { #msi }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `MsiInstallProductA` | wrap | `src/Hooks/DllHooks/Msi.cpp:10` | snapshot state |  |
-| `MsiInstallProductW` | wrap | `src/Hooks/DllHooks/Msi.cpp:31` | snapshot state |  |
+| `MsiInstallProductA` | wrap | `src/Hooks/DllHooks/Msi.cpp:9` | snapshot state |  |
+| `MsiInstallProductW` | wrap | `src/Hooks/DllHooks/Msi.cpp:30` | snapshot state |  |
 
 ## msvcrt { #msvcrt }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `srand` | wrap | `src/Hooks/DllHooks/Msvcrt.cpp:36` | not yet migrated |  |
-| `system` | wrap | `src/Hooks/DllHooks/Msvcrt.cpp:15` | not yet migrated |  |
+| `srand` | wrap | `src/Hooks/DllHooks/Msvcrt.cpp:35` | not yet migrated |  |
+| `system` | wrap | `src/Hooks/DllHooks/Msvcrt.cpp:14` | not yet migrated |  |
 
 ## mswsock { #mswsock }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `ConnectEx` | wrap | `src/Hooks/DllHooks/Mswsock.cpp:15` | snapshot state |  |
-| `NSPStartup` | wrap | `src/Hooks/DllHooks/Mswsock.cpp:32` | not yet migrated |  |
-| `TransmitFile` | wrap | `src/Hooks/DllHooks/Mswsock.cpp:43` | not yet migrated |  |
+| `ConnectEx` | wrap | `src/Hooks/DllHooks/Mswsock.cpp:14` | snapshot state |  |
+| `NSPStartup` | wrap | `src/Hooks/DllHooks/Mswsock.cpp:31` | not yet migrated |  |
+| `TransmitFile` | wrap | `src/Hooks/DllHooks/Mswsock.cpp:42` | not yet migrated |  |
 
 ## ncrypt { #ncrypt }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `NCryptCreatePersistedKey` | wrap | `src/Hooks/DllHooks/Ncrypt.cpp:11` | not yet migrated |  |
+| `NCryptCreatePersistedKey` | wrap | `src/Hooks/DllHooks/Ncrypt.cpp:10` | not yet migrated |  |
 | `NCryptDecrypt` | edit | `hooks/ncrypt.lua` |  |  |
 | `NCryptEncrypt` | edit | `hooks/ncrypt.lua` |  |  |
 | `NCryptFinalizeKey` | edit | `hooks/ncrypt.lua` |  |  |
-| `NCryptImportKey` | wrap | `src/Hooks/DllHooks/Ncrypt.cpp:36` | not yet migrated |  |
-| `NCryptOpenKey` | wrap | `src/Hooks/DllHooks/Ncrypt.cpp:63` | not yet migrated |  |
+| `NCryptImportKey` | wrap | `src/Hooks/DllHooks/Ncrypt.cpp:35` | not yet migrated |  |
+| `NCryptOpenKey` | wrap | `src/Hooks/DllHooks/Ncrypt.cpp:62` | not yet migrated |  |
 | `SslDecryptPacket` | edit | `hooks/ncrypt.lua` |  |  |
 | `SslEncryptPacket` | edit | `hooks/ncrypt.lua` |  |  |
 | `SslExpandExporterMasterKey` | edit | `hooks/ncrypt.lua` |  |  |
 | `SslExpandTrafficKeys` | edit | `hooks/ncrypt.lua` |  |  |
-| `SslGenerateMasterKey` | wrap | `src/Hooks/DllHooks/Ncrypt.cpp:88` | not yet migrated |  |
+| `SslGenerateMasterKey` | wrap | `src/Hooks/DllHooks/Ncrypt.cpp:87` | not yet migrated |  |
 | `SslGenerateSessionKeys` | edit | `hooks/ncrypt.lua` |  |  |
 | `SslHashHandshake` | edit | `hooks/ncrypt.lua` |  |  |
-| `SslImportMasterKey` | wrap | `src/Hooks/DllHooks/Ncrypt.cpp:106` | not yet migrated |  |
+| `SslImportMasterKey` | wrap | `src/Hooks/DllHooks/Ncrypt.cpp:105` | not yet migrated |  |
 
 ## netapi32 { #netapi32 }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
 | `DsEnumerateDomainTrustsW` | edit | `hooks/netapi32.lua` |  |  |
-| `NetGetJoinInformation` | wrap | `src/Hooks/DllHooks/Netapi32.cpp:73` | memory/loader, snapshot state | `hooks/wrap_netapi32.lua` |
+| `NetGetJoinInformation` | wrap | `src/Hooks/DllHooks/Netapi32.cpp:70` | memory/loader, snapshot state | `hooks/wrap_netapi32.lua` |
 | `NetShareAdd` | edit | `hooks/netapi32.lua` |  |  |
 | `NetShareCheck` | edit | `hooks/netapi32.lua` |  |  |
-| `NetShareEnum` | wrap | `src/Hooks/DllHooks/Netapi32.cpp:15` | not yet migrated | `hooks/wrap_netapi32.lua` |
-| `NetShareGetInfo` | wrap | `src/Hooks/DllHooks/Netapi32.cpp:50` | not yet migrated | `hooks/wrap_netapi32.lua` |
+| `NetShareEnum` | wrap | `src/Hooks/DllHooks/Netapi32.cpp:14` | not yet migrated | `hooks/wrap_netapi32.lua` |
+| `NetShareGetInfo` | wrap | `src/Hooks/DllHooks/Netapi32.cpp:47` | not yet migrated | `hooks/wrap_netapi32.lua` |
 | `NetShareSetInfo` | edit | `hooks/netapi32.lua` |  |  |
 | `NetUserGetInfo` | edit | `hooks/netapi32.lua` |  |  |
 | `NetUserGetLocalGroups` | edit | `hooks/netapi32.lua` |  |  |
@@ -884,268 +884,268 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
 | `DbgUiWaitStateChange` | edit | `hooks/ntdll_1.lua` |  |  |
-| `EtwEventRegister` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:67` | not yet migrated | `hooks/ntdll_1.lua` |
+| `EtwEventRegister` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:66` | not yet migrated | `hooks/ntdll_1.lua` |
 | `EtwEventSetInformation` | edit | `hooks/ntdll_1.lua` |  |  |
 | `EtwEventUnregister` | edit | `hooks/ntdll_1.lua` |  |  |
-| `LdrLoadDll` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5684` | memory/loader, snapshot state |  |
-| `NtAddAtom` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3498` | snapshot state |  |
-| `NtAddAtomEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3530` | not yet migrated | `hooks/ntdll_1.lua` |
-| `NtAdjustPrivilegesToken` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2664` | snapshot state |  |
-| `NtAlertResumeThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1565` | snapshot state |  |
-| `NtAllocateVirtualMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:204` | memory/loader, snapshot state |  |
-| `NtAllocateVirtualMemoryEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3541` | memory/loader, snapshot state |  |
+| `LdrLoadDll` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:5690` | memory/loader, snapshot state |  |
+| `NtAddAtom` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3497` | snapshot state |  |
+| `NtAddAtomEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3529` | not yet migrated | `hooks/ntdll_1.lua` |
+| `NtAdjustPrivilegesToken` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2665` | snapshot state |  |
+| `NtAlertResumeThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1564` | snapshot state |  |
+| `NtAllocateVirtualMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:203` | memory/loader, snapshot state |  |
+| `NtAllocateVirtualMemoryEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3540` | memory/loader, snapshot state |  |
 | `NtClose` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3092` | snapshot state |  |
-| `NtCommitTransaction` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3572` | snapshot state |  |
+| `NtCommitTransaction` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3571` | snapshot state |  |
 | `NtContinue` | edit | `hooks/ntdll_1.lua` |  |  |
 | `NtContinueEx` | edit | `hooks/ntdll_1.lua` |  |  |
-| `NtCreateDirectoryObject` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2314` | snapshot state |  |
+| `NtCreateDirectoryObject` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2315` | snapshot state |  |
 | `NtCreateEvent` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3107` | snapshot state |  |
-| `NtCreateFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1674` | snapshot state |  |
-| `NtCreateKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2403` | snapshot state |  |
-| `NtCreateMutant` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3587` | snapshot state |  |
-| `NtCreateNamedPipeFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2280` | snapshot state |  |
+| `NtCreateFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1675` | snapshot state |  |
+| `NtCreateKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2404` | snapshot state |  |
+| `NtCreateMutant` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3586` | snapshot state |  |
+| `NtCreateNamedPipeFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2281` | snapshot state |  |
 | `NtCreateProcess` | edit | `hooks/ntdll_1.lua` |  |  |
 | `NtCreateProcessEx` | edit | `hooks/ntdll_1.lua` |  |  |
-| `NtCreateSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3268` | snapshot state |  |
+| `NtCreateSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3267` | snapshot state |  |
 | `NtCreateThread` | edit | `hooks/ntdll_1.lua` |  |  |
-| `NtCreateThreadEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:252` | snapshot state |  |
-| `NtCreateTransaction` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3609` | snapshot state |  |
+| `NtCreateThreadEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:251` | snapshot state |  |
+| `NtCreateTransaction` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3608` | snapshot state |  |
 | `NtCreateUserProcess` | edit | `hooks/ntdll_1.lua` |  |  |
 | `NtDelayExecution` | edit | `hooks/ntdll_1.lua` |  |  |
-| `NtDeleteAtom` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3624` | snapshot state |  |
-| `NtDeleteFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1924` | snapshot state |  |
-| `NtDeleteKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2435` | snapshot state |  |
-| `NtDeleteValueKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2452` | snapshot state |  |
-| `NtDeviceIoControlFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:314` | snapshot state |  |
+| `NtDeleteAtom` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3623` | snapshot state |  |
+| `NtDeleteFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1925` | snapshot state |  |
+| `NtDeleteKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2436` | snapshot state |  |
+| `NtDeleteValueKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2453` | snapshot state |  |
+| `NtDeviceIoControlFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:313` | snapshot state |  |
 | `NtDuplicateObject` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3160` | snapshot state |  |
-| `NtEnumerateKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3639` | snapshot state |  |
-| `NtEnumerateValueKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3685` | snapshot state |  |
-| `NtFindAtom` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3736` | snapshot state |  |
-| `NtFreeVirtualMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3765` | memory/loader, snapshot state |  |
-| `NtGetContextThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3787` | snapshot state |  |
-| `NtLoadDriver` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:279` | snapshot state |  |
+| `NtEnumerateKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3638` | snapshot state |  |
+| `NtEnumerateValueKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3683` | snapshot state |  |
+| `NtFindAtom` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3734` | snapshot state |  |
+| `NtFreeVirtualMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3763` | memory/loader, snapshot state |  |
+| `NtGetContextThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3785` | snapshot state |  |
+| `NtLoadDriver` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:278` | snapshot state |  |
 | `NtLoadKey` | edit | `hooks/ntdll_1.lua` |  |  |
 | `NtLoadKey2` | edit | `hooks/ntdll_1.lua` |  |  |
 | `NtLoadKeyEx` | edit | `hooks/ntdll_1.lua` |  |  |
 | `NtMakePermanentObject` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3215` | snapshot state |  |
 | `NtMakeTemporaryObject` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3233` | snapshot state |  |
-| `NtMapViewOfSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:358` | memory/loader, snapshot state |  |
-| `NtMapViewOfSectionEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:358` | memory/loader, snapshot state |  |
-| `NtOpenDirectoryObject` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2347` | snapshot state |  |
+| `NtMapViewOfSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:357` | memory/loader, snapshot state |  |
+| `NtMapViewOfSectionEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:357` | memory/loader, snapshot state |  |
+| `NtOpenDirectoryObject` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2348` | snapshot state |  |
 | `NtOpenEvent` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3136` | not yet migrated | `hooks/ntdll_1.lua` |
-| `NtOpenFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1750` | snapshot state |  |
-| `NtOpenKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2479` | snapshot state |  |
-| `NtOpenKeyEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2479` | snapshot state |  |
-| `NtOpenMutant` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3820` | not yet migrated | `hooks/ntdll_1.lua` |
-| `NtOpenProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2605` | snapshot state |  |
-| `NtOpenProcessToken` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2636` | snapshot state |  |
-| `NtOpenSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3316` | not yet migrated | `hooks/ntdll_1.lua` |
-| `NtOpenThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2729` | snapshot state |  |
+| `NtOpenFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1751` | snapshot state |  |
+| `NtOpenKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2480` | snapshot state |  |
+| `NtOpenKeyEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2480` | snapshot state |  |
+| `NtOpenMutant` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3818` | not yet migrated | `hooks/ntdll_1.lua` |
+| `NtOpenProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2606` | snapshot state |  |
+| `NtOpenProcessToken` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2637` | snapshot state |  |
+| `NtOpenSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3315` | not yet migrated | `hooks/ntdll_1.lua` |
+| `NtOpenThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2730` | snapshot state |  |
 | `NtOpenTransaction` | edit | `hooks/ntdll_1.lua` |  |  |
 | `NtPowerInformation` | edit | `hooks/ntdll_1.lua` |  |  |
-| `NtProtectVirtualMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:432` | memory/loader, snapshot state |  |
-| `NtQueryAttributesFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1943` | snapshot state |  |
+| `NtProtectVirtualMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:431` | memory/loader, snapshot state |  |
+| `NtQueryAttributesFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1944` | snapshot state |  |
 | `NtQueryDefaultUILanguage` | edit | `hooks/ntdll_1.lua` |  |  |
-| `NtQueryDirectoryFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2188` | snapshot state |  |
+| `NtQueryDirectoryFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2189` | snapshot state |  |
 | `NtQueryDirectoryObject` | edit | `hooks/ntdll_1.lua` |  |  |
-| `NtQueryFullAttributesFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1978` | snapshot state |  |
-| `NtQueryInformationAtom` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3839` | snapshot state |  |
-| `NtQueryInformationFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2018` | snapshot state |  |
-| `NtQueryInformationProcess` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4722` | not yet migrated | `hooks/ntdll_1.lua` |
+| `NtQueryFullAttributesFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1979` | snapshot state |  |
+| `NtQueryInformationAtom` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3837` | snapshot state |  |
+| `NtQueryInformationFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2019` | snapshot state |  |
+| `NtQueryInformationProcess` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:4715` | not yet migrated | `hooks/ntdll_1.lua` |
 | `NtQueryInformationThread` | edit | `hooks/ntdll_1.lua` |  |  |
-| `NtQueryInformationToken` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2696` | snapshot state |  |
+| `NtQueryInformationToken` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2697` | snapshot state |  |
 | `NtQueryInstallUILanguage` | edit | `hooks/ntdll_1.lua` |  |  |
-| `NtQueryKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2509` | snapshot state |  |
+| `NtQueryKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2510` | snapshot state |  |
 | `NtQueryLicenseValue` | edit | `hooks/ntdll_1.lua` |  |  |
-| `NtQueryMultipleValueKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3879` | snapshot state |  |
+| `NtQueryMultipleValueKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3877` | snapshot state |  |
 | `NtQueryPerformanceCounter` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2825` | snapshot state |  |
-| `NtQuerySystemEnvironmentValueEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2763` | not yet migrated |  |
-| `NtQuerySystemInformation` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2777` | not yet migrated |  |
+| `NtQuerySystemEnvironmentValueEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2764` | not yet migrated |  |
+| `NtQuerySystemInformation` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2778` | not yet migrated |  |
 | `NtQuerySystemTime` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2863` | not yet migrated |  |
-| `NtQueryTimer` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3925` | not yet migrated |  |
-| `NtQueryValueKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3942` | snapshot state |  |
-| `NtQueryVolumeInformationFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2246` | snapshot state |  |
-| `NtQueueApcThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8006` | snapshot state |  |
-| `NtQueueApcThreadEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3345` | snapshot state |  |
-| `NtQueueApcThreadEx2` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3345` | snapshot state |  |
-| `NtRaiseException` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3994` | not yet migrated |  |
-| `NtRaiseHardError` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4009` | not yet migrated |  |
-| `NtReadFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1800` | snapshot state |  |
-| `NtReadVirtualMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3369` | snapshot state |  |
-| `NtReadVirtualMemoryEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3369` | snapshot state |  |
-| `NtReleaseMutant` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4025` | snapshot state |  |
-| `NtRenameKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4053` | not yet migrated |  |
-| `NtReplaceKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4062` | not yet migrated |  |
+| `NtQueryTimer` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3922` | not yet migrated |  |
+| `NtQueryValueKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3939` | snapshot state |  |
+| `NtQueryVolumeInformationFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2247` | snapshot state |  |
+| `NtQueueApcThread` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:8010` | snapshot state |  |
+| `NtQueueApcThreadEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3344` | snapshot state |  |
+| `NtQueueApcThreadEx2` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3344` | snapshot state |  |
+| `NtRaiseException` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3991` | not yet migrated |  |
+| `NtRaiseHardError` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4006` | not yet migrated |  |
+| `NtReadFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1801` | snapshot state |  |
+| `NtReadVirtualMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3368` | snapshot state |  |
+| `NtReadVirtualMemoryEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3368` | snapshot state |  |
+| `NtReleaseMutant` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4022` | snapshot state |  |
+| `NtRenameKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4050` | not yet migrated |  |
+| `NtReplaceKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4059` | not yet migrated |  |
 | `NtResumeProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2882` | snapshot state |  |
 | `NtResumeThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2906` | snapshot state |  |
-| `NtRollbackTransaction` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4071` | snapshot state |  |
-| `NtSaveKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4086` | not yet migrated |  |
-| `NtSaveKeyEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4095` | not yet migrated |  |
-| `NtSetContextThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4104` | context switch, snapshot state |  |
-| `NtSetInformationFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2088` | snapshot state |  |
-| `NtSetInformationProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4137` | not yet migrated |  |
-| `NtSetInformationThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4149` | not yet migrated |  |
+| `NtRollbackTransaction` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4068` | snapshot state |  |
+| `NtSaveKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4083` | not yet migrated |  |
+| `NtSaveKeyEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4092` | not yet migrated |  |
+| `NtSetContextThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4101` | context switch, snapshot state |  |
+| `NtSetInformationFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2089` | snapshot state |  |
+| `NtSetInformationProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4134` | not yet migrated |  |
+| `NtSetInformationThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4146` | not yet migrated |  |
 | `NtSetSystemEnvironmentValueEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2936` | not yet migrated |  |
 | `NtSetSystemPowerState` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2950` | not yet migrated |  |
 | `NtSetTimer` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2845` | not yet migrated |  |
 | `NtSetTimerEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2854` | not yet migrated |  |
-| `NtSetValueKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2555` | snapshot state |  |
+| `NtSetValueKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2556` | snapshot state |  |
 | `NtShutdownSystem` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2964` | not yet migrated |  |
 | `NtSuspendProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2978` | blocking, snapshot state |  |
 | `NtSuspendThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3002` | blocking, snapshot state |  |
 | `NtTerminateProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3034` | context switch, snapshot state |  |
 | `NtTerminateThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3066` | snapshot state |  |
-| `NtTestAlert` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4166` | not yet migrated |  |
-| `NtUnmapViewOfSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:490` | not yet migrated |  |
-| `NtUnmapViewOfSectionEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:490` | not yet migrated |  |
-| `NtWaitForMultipleObjects` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:48` | re-entrant, blocking, snapshot state |  |
+| `NtTestAlert` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4163` | not yet migrated |  |
+| `NtUnmapViewOfSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:489` | not yet migrated |  |
+| `NtUnmapViewOfSectionEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:489` | not yet migrated |  |
+| `NtWaitForMultipleObjects` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:47` | re-entrant, blocking, snapshot state |  |
 | `NtWaitForSingleObject` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3249` | re-entrant, blocking, snapshot state |  |
-| `NtWow64ReadVirtualMemory64` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3410` | not yet migrated |  |
-| `NtWow64WriteVirtualMemory64` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3424` | not yet migrated |  |
-| `NtWriteFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1853` | snapshot state |  |
-| `NtWriteVirtualMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:523` | snapshot state |  |
-| `NtYieldExecution` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4176` | not yet migrated |  |
-| `RtlAcquireSRWLockExclusive` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:558` | not yet migrated |  |
-| `RtlAddFunctionTable` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:570` | not yet migrated |  |
-| `RtlAddGrowableFunctionTable` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:600` | not yet migrated |  |
-| `RtlAddVectoredExceptionHandler` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4186` | snapshot state |  |
-| `RtlAllocateHeap` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:632` | memory/loader |  |
-| `RtlCaptureContext` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:724` | not yet migrated |  |
-| `RtlCompareMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:740` | not yet migrated |  |
-| `RtlCompressBuffer` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4196` | not yet migrated |  |
-| `RtlCopyMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4217` | not yet migrated |  |
-| `RtlCreateHeap` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3438` | memory/loader |  |
-| `RtlCreateUserProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1599` | not yet migrated |  |
-| `RtlCreateUserThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4240` | not yet migrated |  |
-| `RtlDecodePointer` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:772` | not yet migrated |  |
-| `RtlDecompressBuffer` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:786` | not yet migrated |  |
-| `RtlDeleteCriticalSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:814` | not yet migrated |  |
-| `RtlDeleteFunctionTable` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:827` | not yet migrated |  |
-| `RtlDeleteGrowableFunctionTable` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:850` | not yet migrated |  |
-| `RtlDestroyHeap` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:932` | memory/loader, snapshot state |  |
-| `RtlDispatchException` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4253` | unwinding |  |
-| `RtlDllShutdownInProgress` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:864` | context switch, snapshot state |  |
-| `RtlDosPathNameToNtPathName_U` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4265` | memory/loader, snapshot state |  |
-| `RtlEncodePointer` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:877` | not yet migrated |  |
-| `RtlEnterCriticalSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:891` | not yet migrated |  |
-| `RtlFlsGetValue2` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:904` | not yet migrated |  |
-| `RtlFreeHeap` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:969` | memory/loader |  |
-| `RtlGetVersion` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:15` | snapshot state |  |
-| `RtlGrowFunctionTable` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:988` | not yet migrated |  |
-| `RtlInitializeCriticalSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1010` | not yet migrated |  |
-| `RtlInitializeSListHead` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1023` | not yet migrated |  |
-| `RtlInitUnicodeString` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1038` | not yet migrated |  |
-| `RtlInstallFunctionTableCallback` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1070` | not yet migrated |  |
-| `RtlLeaveCriticalSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1083` | not yet migrated |  |
-| `RtlLookupFunctionEntry` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1096` | not yet migrated |  |
-| `RtlMoveMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4301` | not yet migrated |  |
-| `RtlPcToFileHeader` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1119` | not yet migrated |  |
-| `RtlQueryPerformanceFrequency` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1140` | not yet migrated |  |
-| `RtlRaiseException` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1157` | unwinding, context switch, snapshot state |  |
-| `RtlReAllocateHeap` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:671` | memory/loader |  |
-| `RtlReleaseSRWLockExclusive` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1196` | not yet migrated |  |
-| `RtlRemoveVectoredExceptionHandler` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4313` | snapshot state |  |
-| `RtlReportSilentProcessExit` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4322` | not yet migrated |  |
-| `RtlRestoreContext` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1208` | context switch, snapshot state |  |
-| `RtlRunOnceInitialize` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1230` | not yet migrated |  |
-| `RtlSetCurrentTransaction` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4334` | not yet migrated |  |
-| `RtlSetLastWin32Error` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6659` | snapshot state |  |
-| `RtlSetProcessIsCritical` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4346` | not yet migrated |  |
-| `RtlSizeHeap` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:950` | memory/loader |  |
-| `RtlUnwind` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1282` | unwinding, context switch, memory/loader, snapshot state |  |
-| `RtlUnwindEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1247` | unwinding, memory/loader, snapshot state |  |
-| `RtlUserThreadStart` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4364` | not yet migrated |  |
-| `RtlVerifyVersionInfo` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1380` | snapshot state |  |
-| `RtlVirtualUnwind` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1442` | not yet migrated |  |
-| `RtlVirtualUnwind2` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1410` | not yet migrated |  |
-| `RtlWakeAllConditionVariable` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1469` | not yet migrated |  |
-| `RtlWow64GetThreadContext` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3468` | not yet migrated |  |
-| `RtlWow64SetThreadContext` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3481` | not yet migrated |  |
-| `vDbgPrintExWithPrefixInternal` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4376` | not yet migrated |  |
-| `VerSetConditionMask` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1481` | not yet migrated |  |
-| `ZwAdjustPrivilegesToken` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2664` | snapshot state |  |
-| `ZwAlertResumeThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1565` | snapshot state |  |
-| `ZwCreateDirectoryObject` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2314` | snapshot state |  |
-| `ZwCreateFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1674` | snapshot state |  |
-| `ZwCreateKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2403` | snapshot state |  |
-| `ZwCreateNamedPipeFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2280` | snapshot state |  |
-| `ZwCreateProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1599` | not yet migrated |  |
-| `ZwCreateProcessEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1599` | not yet migrated |  |
-| `ZwCreateSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3268` | snapshot state |  |
-| `ZwCreateThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1616` | not yet migrated |  |
-| `ZwCreateUserProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1599` | not yet migrated |  |
+| `NtWow64ReadVirtualMemory64` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3409` | not yet migrated |  |
+| `NtWow64WriteVirtualMemory64` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3423` | not yet migrated |  |
+| `NtWriteFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1854` | snapshot state |  |
+| `NtWriteVirtualMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:522` | snapshot state |  |
+| `NtYieldExecution` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4173` | not yet migrated |  |
+| `RtlAcquireSRWLockExclusive` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:557` | not yet migrated |  |
+| `RtlAddFunctionTable` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:569` | not yet migrated |  |
+| `RtlAddGrowableFunctionTable` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:599` | not yet migrated |  |
+| `RtlAddVectoredExceptionHandler` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4183` | snapshot state |  |
+| `RtlAllocateHeap` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:631` | memory/loader |  |
+| `RtlCaptureContext` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:723` | not yet migrated |  |
+| `RtlCompareMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:739` | not yet migrated |  |
+| `RtlCompressBuffer` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4193` | not yet migrated |  |
+| `RtlCopyMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4214` | not yet migrated |  |
+| `RtlCreateHeap` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3437` | memory/loader |  |
+| `RtlCreateUserProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1595` | not yet migrated |  |
+| `RtlCreateUserThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4237` | not yet migrated |  |
+| `RtlDecodePointer` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:771` | not yet migrated |  |
+| `RtlDecompressBuffer` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:785` | not yet migrated |  |
+| `RtlDeleteCriticalSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:813` | not yet migrated |  |
+| `RtlDeleteFunctionTable` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:826` | not yet migrated |  |
+| `RtlDeleteGrowableFunctionTable` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:849` | not yet migrated |  |
+| `RtlDestroyHeap` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:931` | memory/loader, snapshot state |  |
+| `RtlDispatchException` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4248` | unwinding |  |
+| `RtlDllShutdownInProgress` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:863` | context switch, snapshot state |  |
+| `RtlDosPathNameToNtPathName_U` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4260` | memory/loader, snapshot state |  |
+| `RtlEncodePointer` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:876` | not yet migrated |  |
+| `RtlEnterCriticalSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:890` | not yet migrated |  |
+| `RtlFlsGetValue2` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:903` | not yet migrated |  |
+| `RtlFreeHeap` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:968` | memory/loader |  |
+| `RtlGetVersion` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:14` | snapshot state |  |
+| `RtlGrowFunctionTable` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:987` | not yet migrated |  |
+| `RtlInitializeCriticalSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1009` | not yet migrated |  |
+| `RtlInitializeSListHead` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1022` | not yet migrated |  |
+| `RtlInitUnicodeString` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1037` | not yet migrated |  |
+| `RtlInstallFunctionTableCallback` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1069` | not yet migrated |  |
+| `RtlLeaveCriticalSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1082` | not yet migrated |  |
+| `RtlLookupFunctionEntry` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1095` | not yet migrated |  |
+| `RtlMoveMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4296` | not yet migrated |  |
+| `RtlPcToFileHeader` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1118` | not yet migrated |  |
+| `RtlQueryPerformanceFrequency` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1139` | not yet migrated |  |
+| `RtlRaiseException` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1156` | unwinding, context switch, snapshot state |  |
+| `RtlReAllocateHeap` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:670` | memory/loader |  |
+| `RtlReleaseSRWLockExclusive` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1195` | not yet migrated |  |
+| `RtlRemoveVectoredExceptionHandler` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4306` | snapshot state |  |
+| `RtlReportSilentProcessExit` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4315` | not yet migrated |  |
+| `RtlRestoreContext` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1207` | context switch, snapshot state |  |
+| `RtlRunOnceInitialize` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1229` | not yet migrated |  |
+| `RtlSetCurrentTransaction` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4327` | not yet migrated |  |
+| `RtlSetLastWin32Error` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6665` | snapshot state |  |
+| `RtlSetProcessIsCritical` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4339` | not yet migrated |  |
+| `RtlSizeHeap` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:949` | memory/loader |  |
+| `RtlUnwind` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1281` | unwinding, context switch, memory/loader, snapshot state |  |
+| `RtlUnwindEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1246` | unwinding, memory/loader, snapshot state |  |
+| `RtlUserThreadStart` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4357` | not yet migrated |  |
+| `RtlVerifyVersionInfo` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1379` | snapshot state |  |
+| `RtlVirtualUnwind` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1441` | not yet migrated |  |
+| `RtlVirtualUnwind2` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1409` | not yet migrated |  |
+| `RtlWakeAllConditionVariable` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1468` | not yet migrated |  |
+| `RtlWow64GetThreadContext` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3467` | not yet migrated |  |
+| `RtlWow64SetThreadContext` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3480` | not yet migrated |  |
+| `vDbgPrintExWithPrefixInternal` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:4367` | not yet migrated |  |
+| `VerSetConditionMask` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1480` | not yet migrated |  |
+| `ZwAdjustPrivilegesToken` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2665` | snapshot state |  |
+| `ZwAlertResumeThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1564` | snapshot state |  |
+| `ZwCreateDirectoryObject` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2315` | snapshot state |  |
+| `ZwCreateFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1675` | snapshot state |  |
+| `ZwCreateKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2404` | snapshot state |  |
+| `ZwCreateNamedPipeFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2281` | snapshot state |  |
+| `ZwCreateProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1595` | not yet migrated |  |
+| `ZwCreateProcessEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1595` | not yet migrated |  |
+| `ZwCreateSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3267` | snapshot state |  |
+| `ZwCreateThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1612` | not yet migrated |  |
+| `ZwCreateUserProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1595` | not yet migrated |  |
 | `ZwDelayExecution` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2808` | not yet migrated |  |
-| `ZwDeleteFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1924` | snapshot state |  |
-| `ZwDeleteKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2435` | snapshot state |  |
-| `ZwDeleteValueKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2452` | snapshot state |  |
-| `ZwGetCurrentProcessorNumber` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1552` | not yet migrated |  |
-| `ZwLoadDriver` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:279` | snapshot state |  |
-| `ZwOpenDirectoryObject` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2347` | snapshot state |  |
-| `ZwOpenFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1750` | snapshot state |  |
-| `ZwOpenKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2479` | snapshot state |  |
-| `ZwOpenKeyEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2479` | snapshot state |  |
-| `ZwOpenProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2605` | snapshot state |  |
-| `ZwOpenProcessToken` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2636` | snapshot state |  |
-| `ZwOpenSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3316` | not yet migrated |  |
-| `ZwOpenThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2729` | snapshot state |  |
-| `ZwQueryAttributesFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1943` | snapshot state |  |
-| `ZwQueryDirectoryFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2188` | snapshot state |  |
-| `ZwQueryDirectoryObject` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2386` | not yet migrated |  |
-| `ZwQueryFullAttributesFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1978` | snapshot state |  |
-| `ZwQueryInformationFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2018` | snapshot state |  |
-| `ZwQueryInformationToken` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2696` | snapshot state |  |
-| `ZwQueryKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2509` | snapshot state |  |
+| `ZwDeleteFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1925` | snapshot state |  |
+| `ZwDeleteKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2436` | snapshot state |  |
+| `ZwDeleteValueKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2453` | snapshot state |  |
+| `ZwGetCurrentProcessorNumber` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1551` | not yet migrated |  |
+| `ZwLoadDriver` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:278` | snapshot state |  |
+| `ZwOpenDirectoryObject` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2348` | snapshot state |  |
+| `ZwOpenFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1751` | snapshot state |  |
+| `ZwOpenKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2480` | snapshot state |  |
+| `ZwOpenKeyEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2480` | snapshot state |  |
+| `ZwOpenProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2606` | snapshot state |  |
+| `ZwOpenProcessToken` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2637` | snapshot state |  |
+| `ZwOpenSection` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3315` | not yet migrated |  |
+| `ZwOpenThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2730` | snapshot state |  |
+| `ZwQueryAttributesFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1944` | snapshot state |  |
+| `ZwQueryDirectoryFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2189` | snapshot state |  |
+| `ZwQueryDirectoryObject` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2387` | not yet migrated |  |
+| `ZwQueryFullAttributesFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1979` | snapshot state |  |
+| `ZwQueryInformationFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2019` | snapshot state |  |
+| `ZwQueryInformationToken` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2697` | snapshot state |  |
+| `ZwQueryKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2510` | snapshot state |  |
 | `ZwQueryPerformanceCounter` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2825` | snapshot state |  |
-| `ZwQuerySystemEnvironmentValueEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2763` | not yet migrated |  |
-| `ZwQuerySystemInformation` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2777` | not yet migrated |  |
+| `ZwQuerySystemEnvironmentValueEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2764` | not yet migrated |  |
+| `ZwQuerySystemInformation` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2778` | not yet migrated |  |
 | `ZwQuerySystemTime` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2863` | not yet migrated |  |
-| `ZwQueryVolumeInformationFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2246` | snapshot state |  |
-| `ZwReadFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1800` | snapshot state |  |
-| `ZwReadVirtualMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3369` | snapshot state |  |
+| `ZwQueryVolumeInformationFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2247` | snapshot state |  |
+| `ZwReadFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1801` | snapshot state |  |
+| `ZwReadVirtualMemory` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3368` | snapshot state |  |
 | `ZwResumeProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2882` | snapshot state |  |
 | `ZwResumeThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2906` | snapshot state |  |
-| `ZwSetInformationFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2088` | snapshot state |  |
+| `ZwSetInformationFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2089` | snapshot state |  |
 | `ZwSetSystemEnvironmentValueEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2936` | not yet migrated |  |
 | `ZwSetSystemPowerState` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2950` | not yet migrated |  |
 | `ZwSetTimer` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2845` | not yet migrated |  |
 | `ZwSetTimerEx` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2854` | not yet migrated |  |
-| `ZwSetValueKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2555` | snapshot state |  |
+| `ZwSetValueKey` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2556` | snapshot state |  |
 | `ZwShutdownSystem` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2964` | not yet migrated |  |
 | `ZwSuspendProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:2978` | blocking, snapshot state |  |
 | `ZwSuspendThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3002` | blocking, snapshot state |  |
 | `ZwTerminateProcess` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3034` | context switch, snapshot state |  |
 | `ZwTerminateThread` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:3066` | snapshot state |  |
-| `ZwWriteFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1853` | snapshot state |  |
+| `ZwWriteFile` | wrap | `src/Hooks/DllHooks/Ntdll.cpp:1854` | snapshot state |  |
 
 ## ole32 { #ole32 }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `CLSIDFromProgID` | wrap | `src/Hooks/DllHooks/Ole32.cpp:15` | not yet migrated |  |
-| `CLSIDFromProgIDEx` | wrap | `src/Hooks/DllHooks/Ole32.cpp:35` | not yet migrated |  |
-| `CoCreateInstance` | wrap | `src/Hooks/DllHooks/Combase.cpp:136` | not yet migrated |  |
-| `CoCreateInstanceEx` | wrap | `src/Hooks/DllHooks/Combase.cpp:161` | not yet migrated |  |
-| `CoGetClassObject` | wrap | `src/Hooks/DllHooks/Combase.cpp:194` | not yet migrated |  |
-| `CoGetObject` | wrap | `src/Hooks/DllHooks/Combase.cpp:217` | not yet migrated |  |
-| `MkParseDisplayName` | wrap | `src/Hooks/DllHooks/Ole32.cpp:54` | not yet migrated |  |
-| `OleConvertOLESTREAMToIStorage` | wrap | `src/Hooks/DllHooks/Ole32.cpp:76` | not yet migrated |  |
+| `CLSIDFromProgID` | wrap | `src/Hooks/DllHooks/Ole32.cpp:14` | not yet migrated |  |
+| `CLSIDFromProgIDEx` | wrap | `src/Hooks/DllHooks/Ole32.cpp:34` | not yet migrated |  |
+| `CoCreateInstance` | wrap | `src/Hooks/DllHooks/Combase.cpp:140` | not yet migrated |  |
+| `CoCreateInstanceEx` | wrap | `src/Hooks/DllHooks/Combase.cpp:165` | not yet migrated |  |
+| `CoGetClassObject` | wrap | `src/Hooks/DllHooks/Combase.cpp:198` | not yet migrated |  |
+| `CoGetObject` | wrap | `src/Hooks/DllHooks/Combase.cpp:221` | not yet migrated |  |
+| `MkParseDisplayName` | wrap | `src/Hooks/DllHooks/Ole32.cpp:53` | not yet migrated |  |
+| `OleConvertOLESTREAMToIStorage` | wrap | `src/Hooks/DllHooks/Ole32.cpp:75` | not yet migrated |  |
 
 ## oleaut32 { #oleaut32 }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `SysAllocString` | wrap | `src/Hooks/DllHooks/Oleaut32.cpp:15` | snapshot state |  |
-| `SysFreeString` | wrap | `src/Hooks/DllHooks/Oleaut32.cpp:36` | not yet migrated |  |
-| `VarBstrCat` | wrap | `src/Hooks/DllHooks/Oleaut32.cpp:51` | snapshot state |  |
+| `SysAllocString` | wrap | `src/Hooks/DllHooks/Oleaut32.cpp:14` | snapshot state |  |
+| `SysFreeString` | wrap | `src/Hooks/DllHooks/Oleaut32.cpp:35` | not yet migrated |  |
+| `VarBstrCat` | wrap | `src/Hooks/DllHooks/Oleaut32.cpp:50` | snapshot state |  |
 
 ## psapi { #psapi }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `EnumProcessModules` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2239` | snapshot state |  |
-| `EnumProcessModulesEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2286` | snapshot state |  |
-| `GetModuleBaseNameA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2939` | snapshot state |  |
-| `GetModuleFileNameExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:3018` | snapshot state |  |
+| `EnumProcessModules` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2208` | snapshot state |  |
+| `EnumProcessModulesEx` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2255` | snapshot state |  |
+| `GetModuleBaseNameA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2904` | snapshot state |  |
+| `GetModuleFileNameExA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:2983` | snapshot state |  |
 
 ## pstorec { #pstorec }
 
@@ -1157,45 +1157,45 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `RasConnectionNotificationW` | wrap | `src/Hooks/DllHooks/Rasapi32.cpp:15` | not yet migrated |  |
-| `RasValidateEntryNameW` | wrap | `src/Hooks/DllHooks/Rasapi32.cpp:27` | not yet migrated |  |
+| `RasConnectionNotificationW` | wrap | `src/Hooks/DllHooks/Rasapi32.cpp:14` | not yet migrated |  |
+| `RasValidateEntryNameW` | wrap | `src/Hooks/DllHooks/Rasapi32.cpp:26` | not yet migrated |  |
 
 ## rpcrt4 { #rpcrt4 }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `UuidFromStringA` | wrap | `src/Hooks/DllHooks/Rpcrt4.cpp:11` | not yet migrated |  |
+| `UuidFromStringA` | wrap | `src/Hooks/DllHooks/Rpcrt4.cpp:10` | not yet migrated |  |
 
 ## rstrtmgr { #rstrtmgr }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `RmStartSession` | wrap | `src/Hooks/DllHooks/Rstrtmgr.cpp:10` | snapshot state |  |
+| `RmStartSession` | wrap | `src/Hooks/DllHooks/Rstrtmgr.cpp:9` | snapshot state |  |
 
 ## sechost { #sechost }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
 | `CloseTrace` | edit | `hooks/sechost.lua` |  |  |
-| `ControlService` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:178` | snapshot state | `hooks/wrap_sechost.lua` |
+| `ControlService` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:176` | snapshot state | `hooks/wrap_sechost.lua` |
 | `ControlTraceA` | edit | `hooks/sechost.lua` |  |  |
 | `ControlTraceW` | edit | `hooks/sechost.lua` |  |  |
-| `CreateServiceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:221` | snapshot state | `hooks/wrap_sechost.lua` |
-| `CreateServiceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:246` | snapshot state | `hooks/wrap_sechost.lua` |
-| `DeleteService` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:271` | snapshot state | `hooks/wrap_sechost.lua` |
+| `CreateServiceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:219` | snapshot state | `hooks/wrap_sechost.lua` |
+| `CreateServiceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:244` | snapshot state | `hooks/wrap_sechost.lua` |
+| `DeleteService` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:269` | snapshot state | `hooks/wrap_sechost.lua` |
 | `EnableTraceEx2` | edit | `hooks/sechost.lua` |  |  |
 | `EventAccessControl` | edit | `hooks/sechost.lua` |  |  |
 | `EventAccessRemove` | edit | `hooks/sechost.lua` |  |  |
-| `OpenSCManagerA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:313` | snapshot state | `hooks/wrap_sechost.lua` |
-| `OpenSCManagerW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:327` | snapshot state | `hooks/wrap_sechost.lua` |
-| `OpenServiceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:341` | snapshot state | `hooks/wrap_sechost.lua` |
-| `OpenServiceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:355` | snapshot state | `hooks/wrap_sechost.lua` |
+| `OpenSCManagerA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:311` | snapshot state | `hooks/wrap_sechost.lua` |
+| `OpenSCManagerW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:325` | snapshot state | `hooks/wrap_sechost.lua` |
+| `OpenServiceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:339` | snapshot state | `hooks/wrap_sechost.lua` |
+| `OpenServiceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:353` | snapshot state | `hooks/wrap_sechost.lua` |
 | `OpenTraceA` | edit | `hooks/sechost.lua` |  |  |
 | `OpenTraceW` | edit | `hooks/sechost.lua` |  |  |
 | `QueryAllTracesA` | edit | `hooks/sechost.lua` |  |  |
 | `QueryAllTracesW` | edit | `hooks/sechost.lua` |  |  |
-| `StartServiceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1498` | snapshot state | `hooks/wrap_sechost.lua` |
-| `StartServiceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1518` | snapshot state | `hooks/wrap_sechost.lua` |
+| `StartServiceA` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1496` | snapshot state | `hooks/wrap_sechost.lua` |
+| `StartServiceW` | wrap | `src/Hooks/DllHooks/Advapi32.cpp:1516` | snapshot state | `hooks/wrap_sechost.lua` |
 | `StartTraceA` | edit | `hooks/sechost.lua` |  |  |
 | `StartTraceW` | edit | `hooks/sechost.lua` |  |  |
 | `StopTraceA` | edit | `hooks/sechost.lua` |  |  |
@@ -1205,71 +1205,71 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `IsUserAdmin` | wrap | `src/Hooks/DllHooks/Setupapi.cpp:33` | not yet migrated |  |
-| `SetupDiBuildDriverInfoList` | wrap | `src/Hooks/DllHooks/Setupapi.cpp:15` | snapshot state |  |
-| `SetupDiGetClassDevsA` | wrap | `src/Hooks/DllHooks/Setupapi.cpp:44` | snapshot state |  |
-| `SetupDiGetClassDevsW` | wrap | `src/Hooks/DllHooks/Setupapi.cpp:56` | snapshot state |  |
-| `SetupDiGetDeviceRegistryPropertyA` | wrap | `src/Hooks/DllHooks/Setupapi.cpp:67` | snapshot state |  |
-| `SetupDiGetDeviceRegistryPropertyW` | wrap | `src/Hooks/DllHooks/Setupapi.cpp:79` | snapshot state |  |
+| `IsUserAdmin` | wrap | `src/Hooks/DllHooks/Setupapi.cpp:32` | not yet migrated |  |
+| `SetupDiBuildDriverInfoList` | wrap | `src/Hooks/DllHooks/Setupapi.cpp:14` | snapshot state |  |
+| `SetupDiGetClassDevsA` | wrap | `src/Hooks/DllHooks/Setupapi.cpp:43` | snapshot state |  |
+| `SetupDiGetClassDevsW` | wrap | `src/Hooks/DllHooks/Setupapi.cpp:55` | snapshot state |  |
+| `SetupDiGetDeviceRegistryPropertyA` | wrap | `src/Hooks/DllHooks/Setupapi.cpp:66` | snapshot state |  |
+| `SetupDiGetDeviceRegistryPropertyW` | wrap | `src/Hooks/DllHooks/Setupapi.cpp:78` | snapshot state |  |
 
 ## shcore { #shcore }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `CommandLineToArgvW` | wrap | `src/Hooks/DllHooks/Shell32.cpp:77` | memory/loader, snapshot state |  |
+| `CommandLineToArgvW` | wrap | `src/Hooks/DllHooks/Shell32.cpp:81` | memory/loader, snapshot state |  |
 
 ## shell32 { #shell32 }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `CommandLineToArgvW` | wrap | `src/Hooks/DllHooks/Shell32.cpp:77` | memory/loader, snapshot state |  |
+| `CommandLineToArgvW` | wrap | `src/Hooks/DllHooks/Shell32.cpp:81` | memory/loader, snapshot state |  |
 | `ShellExecuteA` | wrap | `src/Hooks/DllHooks/Shell32.cpp:128` | not yet migrated |  |
-| `ShellExecuteExA` | wrap | `src/Hooks/DllHooks/Shell32.cpp:189` | not yet migrated |  |
-| `ShellExecuteExW` | wrap | `src/Hooks/DllHooks/Shell32.cpp:198` | not yet migrated |  |
-| `SHGetFileInfoW` | wrap | `src/Hooks/DllHooks/Shell32.cpp:207` | snapshot state |  |
-| `SHGetFolderPathW` | wrap | `src/Hooks/DllHooks/Shell32.cpp:275` | not yet migrated |  |
-| `SHGetKnownFolderPath` | wrap | `src/Hooks/DllHooks/Shell32.cpp:307` | memory/loader, snapshot state |  |
+| `ShellExecuteExA` | wrap | `src/Hooks/DllHooks/Shell32.cpp:185` | not yet migrated |  |
+| `ShellExecuteExW` | wrap | `src/Hooks/DllHooks/Shell32.cpp:194` | not yet migrated |  |
+| `SHGetFileInfoW` | wrap | `src/Hooks/DllHooks/Shell32.cpp:203` | snapshot state |  |
+| `SHGetFolderPathW` | wrap | `src/Hooks/DllHooks/Shell32.cpp:271` | not yet migrated |  |
+| `SHGetKnownFolderPath` | wrap | `src/Hooks/DllHooks/Shell32.cpp:303` | memory/loader, snapshot state |  |
 
 ## shlwapi { #shlwapi }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `PathFileExistsA` | wrap | `src/Hooks/DllHooks/Shlwapi.cpp:15` | snapshot state |  |
-| `StrCmpNICW` | wrap | `src/Hooks/DllHooks/Shlwapi.cpp:33` | not yet migrated |  |
-| `UrlCanonicalizeW` | wrap | `src/Hooks/DllHooks/Shlwapi.cpp:57` | not yet migrated |  |
+| `PathFileExistsA` | wrap | `src/Hooks/DllHooks/Shlwapi.cpp:14` | snapshot state |  |
+| `StrCmpNICW` | wrap | `src/Hooks/DllHooks/Shlwapi.cpp:32` | not yet migrated |  |
+| `UrlCanonicalizeW` | wrap | `src/Hooks/DllHooks/Shlwapi.cpp:56` | not yet migrated |  |
 
 ## ucrtbase { #ucrtbase }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `__acrt_iob_func` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:15` | snapshot state |  |
-| `__p___argc` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:153` | snapshot state |  |
-| `__p___argv` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:178` | snapshot state |  |
-| `__p__commode` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:246` | snapshot state |  |
-| `__p__fmode` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:265` | snapshot state |  |
-| `__stdio_common_vfprintf` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:298` | snapshot state |  |
-| `__stdio_common_vsprintf` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:328` | not yet migrated |  |
-| `_exit` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1685` | context switch, snapshot state |  |
-| `_initterm` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:102` | re-entrant, context switch, snapshot state |  |
-| `_initterm_e` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:72` | re-entrant, context switch, snapshot state |  |
-| `_seh_filter_exe` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:284` | not yet migrated |  |
-| `_write` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:404` | snapshot state |  |
-| `abort` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1685` | context switch, snapshot state |  |
-| `exit` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1685` | context switch, snapshot state |  |
-| `free` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:51` | snapshot state |  |
-| `malloc` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:132` | snapshot state |  |
-| `srand` | wrap | `src/Hooks/DllHooks/Msvcrt.cpp:36` | not yet migrated |  |
-| `strcpy_s` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:362` | not yet migrated |  |
-| `strlen` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:390` | not yet migrated |  |
-| `system` | wrap | `src/Hooks/DllHooks/Msvcrt.cpp:15` | not yet migrated |  |
+| `__acrt_iob_func` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:14` | snapshot state |  |
+| `__p___argc` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:152` | snapshot state |  |
+| `__p___argv` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:177` | snapshot state |  |
+| `__p__commode` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:245` | snapshot state |  |
+| `__p__fmode` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:264` | snapshot state |  |
+| `__stdio_common_vfprintf` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:297` | snapshot state |  |
+| `__stdio_common_vsprintf` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:327` | not yet migrated |  |
+| `_exit` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1655` | context switch, snapshot state |  |
+| `_initterm` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:101` | re-entrant, context switch, snapshot state |  |
+| `_initterm_e` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:71` | re-entrant, context switch, snapshot state |  |
+| `_seh_filter_exe` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:283` | not yet migrated |  |
+| `_write` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:403` | snapshot state |  |
+| `abort` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1655` | context switch, snapshot state |  |
+| `exit` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:1655` | context switch, snapshot state |  |
+| `free` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:50` | snapshot state |  |
+| `malloc` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:131` | snapshot state |  |
+| `srand` | wrap | `src/Hooks/DllHooks/Msvcrt.cpp:35` | not yet migrated |  |
+| `strcpy_s` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:361` | not yet migrated |  |
+| `strlen` | wrap | `src/Hooks/DllHooks/Ucrtbase.cpp:389` | not yet migrated |  |
+| `system` | wrap | `src/Hooks/DllHooks/Msvcrt.cpp:14` | not yet migrated |  |
 
 ## urlmon { #urlmon }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
 | `CoInternetSetFeatureEnabled` | edit | `hooks/urlmon.lua` |  |  |
-| `FindFirstUrlCacheEntryA` | wrap | `src/Hooks/DllHooks/Urlmon.cpp:10` | snapshot state |  |
-| `FindNextUrlCacheEntryA` | wrap | `src/Hooks/DllHooks/Urlmon.cpp:24` | snapshot state |  |
+| `FindFirstUrlCacheEntryA` | wrap | `src/Hooks/DllHooks/Urlmon.cpp:9` | snapshot state |  |
+| `FindNextUrlCacheEntryA` | wrap | `src/Hooks/DllHooks/Urlmon.cpp:23` | snapshot state |  |
 | `IsValidURL` | edit | `hooks/urlmon.lua` |  |  |
 | `MkParseDisplayNameEx` | edit | `hooks/urlmon.lua` |  |  |
 | `ObtainUserAgentString` | edit | `hooks/urlmon.lua` |  |  |
@@ -1287,86 +1287,86 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
 | `AttachThreadInput` | edit | `hooks/user32_1.lua` |  |  |
-| `BringWindowToTop` | wrap | `src/Hooks/DllHooks/User32.cpp:487` | snapshot state |  |
-| `CallNextHookEx` | wrap | `src/Hooks/DllHooks/User32.cpp:53` | re-entrant, snapshot state |  |
-| `CallWindowProcA` | wrap | `src/Hooks/DllHooks/User32.cpp:504` | re-entrant |  |
-| `ChangeWindowMessageFilter` | wrap | `src/Hooks/DllHooks/User32.cpp:523` | snapshot state |  |
+| `BringWindowToTop` | wrap | `src/Hooks/DllHooks/User32.cpp:481` | snapshot state |  |
+| `CallNextHookEx` | wrap | `src/Hooks/DllHooks/User32.cpp:49` | re-entrant, snapshot state |  |
+| `CallWindowProcA` | wrap | `src/Hooks/DllHooks/User32.cpp:498` | re-entrant |  |
+| `ChangeWindowMessageFilter` | wrap | `src/Hooks/DllHooks/User32.cpp:517` | snapshot state |  |
 | `CountClipboardFormats` | edit | `hooks/user32_1.lua` |  |  |
-| `CreateWindowA` | wrap | `src/Hooks/DllHooks/User32.cpp:86` | snapshot state |  |
-| `CreateWindowExA` | wrap | `src/Hooks/DllHooks/User32.cpp:116` | snapshot state |  |
-| `CreateWindowExW` | wrap | `src/Hooks/DllHooks/User32.cpp:132` | snapshot state |  |
-| `CreateWindowW` | wrap | `src/Hooks/DllHooks/User32.cpp:101` | snapshot state |  |
+| `CreateWindowA` | wrap | `src/Hooks/DllHooks/User32.cpp:82` | snapshot state |  |
+| `CreateWindowExA` | wrap | `src/Hooks/DllHooks/User32.cpp:112` | snapshot state |  |
+| `CreateWindowExW` | wrap | `src/Hooks/DllHooks/User32.cpp:128` | snapshot state |  |
+| `CreateWindowW` | wrap | `src/Hooks/DllHooks/User32.cpp:97` | snapshot state |  |
 | `DefWindowProcA` | edit | `hooks/user32_1.lua` |  |  |
 | `DefWindowProcW` | edit | `hooks/user32_1.lua` |  |  |
-| `DestroyWindow` | wrap | `src/Hooks/DllHooks/User32.cpp:148` | snapshot state |  |
-| `DispatchMessageA` | wrap | `src/Hooks/DllHooks/User32.cpp:166` | re-entrant, snapshot state |  |
-| `DispatchMessageW` | wrap | `src/Hooks/DllHooks/User32.cpp:175` | re-entrant, snapshot state |  |
+| `DestroyWindow` | wrap | `src/Hooks/DllHooks/User32.cpp:144` | snapshot state |  |
+| `DispatchMessageA` | wrap | `src/Hooks/DllHooks/User32.cpp:162` | re-entrant, snapshot state |  |
+| `DispatchMessageW` | wrap | `src/Hooks/DllHooks/User32.cpp:171` | re-entrant, snapshot state |  |
 | `DrawTextExA` | edit | `hooks/user32_1.lua` |  |  |
-| `EnumDesktopWindows` | wrap | `src/Hooks/DllHooks/User32.cpp:540` | re-entrant, snapshot state |  |
+| `EnumDesktopWindows` | wrap | `src/Hooks/DllHooks/User32.cpp:534` | re-entrant, snapshot state |  |
 | `EnumDisplayDevicesA` | edit | `hooks/user32_1.lua` |  |  |
 | `EnumDisplayDevicesW` | edit | `hooks/user32_1.lua` |  |  |
-| `EnumWindows` | wrap | `src/Hooks/DllHooks/User32.cpp:567` | re-entrant, snapshot state |  |
-| `ExitWindowsEx` | wrap | `src/Hooks/DllHooks/User32.cpp:464` | snapshot state |  |
+| `EnumWindows` | wrap | `src/Hooks/DllHooks/User32.cpp:561` | re-entrant, snapshot state |  |
+| `ExitWindowsEx` | wrap | `src/Hooks/DllHooks/User32.cpp:458` | snapshot state |  |
 | `FindWindowA` | edit | `hooks/user32_1.lua` |  |  |
 | `FindWindowExA` | edit | `hooks/user32_1.lua` |  |  |
 | `FindWindowExW` | edit | `hooks/user32_1.lua` |  |  |
 | `FindWindowW` | edit | `hooks/user32_1.lua` |  |  |
 | `GetAsyncKeyState` | edit | `hooks/user32_1.lua` |  |  |
 | `GetClipboardData` | edit | `hooks/user32_1.lua` |  |  |
-| `GetCursorPos` | wrap | `src/Hooks/DllHooks/User32.cpp:593` | snapshot state |  |
-| `GetDC` | wrap | `src/Hooks/DllHooks/User32.cpp:806` | snapshot state |  |
-| `GetDCEx` | wrap | `src/Hooks/DllHooks/User32.cpp:831` | snapshot state |  |
-| `GetDesktopWindow` | wrap | `src/Hooks/DllHooks/User32.cpp:633` | snapshot state |  |
-| `GetForegroundWindow` | wrap | `src/Hooks/DllHooks/User32.cpp:647` | not yet migrated |  |
+| `GetCursorPos` | wrap | `src/Hooks/DllHooks/User32.cpp:587` | snapshot state |  |
+| `GetDC` | wrap | `src/Hooks/DllHooks/User32.cpp:800` | snapshot state |  |
+| `GetDCEx` | wrap | `src/Hooks/DllHooks/User32.cpp:825` | snapshot state |  |
+| `GetDesktopWindow` | wrap | `src/Hooks/DllHooks/User32.cpp:627` | snapshot state |  |
+| `GetForegroundWindow` | wrap | `src/Hooks/DllHooks/User32.cpp:641` | not yet migrated |  |
 | `GetKeyboardLayout` | edit | `hooks/user32_1.lua` |  |  |
 | `GetKeyboardState` | edit | `hooks/user32_1.lua` |  |  |
 | `GetKeynameTextA` | edit | `hooks/user32_1.lua` |  |  |
 | `GetKeyState` | edit | `hooks/user32_1.lua` |  |  |
-| `GetLastInputInfo` | wrap | `src/Hooks/DllHooks/User32.cpp:658` | snapshot state |  |
-| `GetMessageA` | wrap | `src/Hooks/DllHooks/User32.cpp:184` | re-entrant, blocking |  |
-| `GetMessageW` | wrap | `src/Hooks/DllHooks/User32.cpp:193` | re-entrant, blocking |  |
-| `GetProcessWindowStation` | wrap | `src/Hooks/DllHooks/User32.cpp:202` | snapshot state |  |
+| `GetLastInputInfo` | wrap | `src/Hooks/DllHooks/User32.cpp:652` | snapshot state |  |
+| `GetMessageA` | wrap | `src/Hooks/DllHooks/User32.cpp:180` | re-entrant, blocking |  |
+| `GetMessageW` | wrap | `src/Hooks/DllHooks/User32.cpp:189` | re-entrant, blocking |  |
+| `GetProcessWindowStation` | wrap | `src/Hooks/DllHooks/User32.cpp:198` | snapshot state |  |
 | `GetRawInputData` | edit | `hooks/user32_1.lua` |  |  |
 | `GetSystemMetrics` | edit | `hooks/user32_1.lua` |  |  |
-| `GetWindowDC` | wrap | `src/Hooks/DllHooks/User32.cpp:683` | snapshot state |  |
+| `GetWindowDC` | wrap | `src/Hooks/DllHooks/User32.cpp:677` | snapshot state |  |
 | `MapVirtualKeyA` | edit | `hooks/user32_1.lua` |  |  |
 | `MapVirtualKeyExA` | edit | `hooks/user32_1.lua` |  |  |
 | `MessageBoxTimeoutW` | edit | `hooks/user32_1.lua` |  |  |
 | `MessageBoxW` | edit | `hooks/user32_1.lua` |  |  |
-| `MsgWaitForMultipleObjectsEx` | wrap | `src/Hooks/DllHooks/User32.cpp:215` | re-entrant, blocking, snapshot state |  |
+| `MsgWaitForMultipleObjectsEx` | wrap | `src/Hooks/DllHooks/User32.cpp:211` | re-entrant, blocking, snapshot state |  |
 | `OpenClipboard` | edit | `hooks/user32_1.lua` |  |  |
-| `PeekMessageA` | wrap | `src/Hooks/DllHooks/User32.cpp:247` | re-entrant |  |
-| `PeekMessageW` | wrap | `src/Hooks/DllHooks/User32.cpp:256` | re-entrant |  |
-| `PostMessageA` | wrap | `src/Hooks/DllHooks/User32.cpp:265` | snapshot state |  |
-| `PostMessageW` | wrap | `src/Hooks/DllHooks/User32.cpp:274` | snapshot state |  |
-| `PostQuitMessage` | wrap | `src/Hooks/DllHooks/User32.cpp:283` | not yet migrated |  |
-| `PostThreadMessageA` | wrap | `src/Hooks/DllHooks/User32.cpp:299` | snapshot state |  |
-| `PostThreadMessageW` | wrap | `src/Hooks/DllHooks/User32.cpp:308` | snapshot state |  |
-| `RegisterClassExA` | wrap | `src/Hooks/DllHooks/User32.cpp:317` | snapshot state |  |
-| `RegisterClassExW` | wrap | `src/Hooks/DllHooks/User32.cpp:326` | snapshot state |  |
-| `SendMessageA` | wrap | `src/Hooks/DllHooks/User32.cpp:335` | re-entrant, snapshot state |  |
-| `SendMessageCallbackA` | wrap | `src/Hooks/DllHooks/User32.cpp:353` | not yet migrated |  |
-| `SendMessageTimeoutA` | wrap | `src/Hooks/DllHooks/User32.cpp:366` | not yet migrated |  |
-| `SendMessageW` | wrap | `src/Hooks/DllHooks/User32.cpp:344` | re-entrant, snapshot state |  |
-| `SendNotifyMessageA` | wrap | `src/Hooks/DllHooks/User32.cpp:379` | not yet migrated |  |
-| `SendNotifyMessageW` | wrap | `src/Hooks/DllHooks/User32.cpp:379` | not yet migrated |  |
-| `SetClipboardData` | wrap | `src/Hooks/DllHooks/User32.cpp:853` | not yet migrated |  |
-| `SetCursorPos` | wrap | `src/Hooks/DllHooks/User32.cpp:616` | not yet migrated |  |
-| `SetFocus` | wrap | `src/Hooks/DllHooks/User32.cpp:705` | snapshot state |  |
-| `SetForegroundWindow` | wrap | `src/Hooks/DllHooks/User32.cpp:727` | snapshot state |  |
-| `SetPhysicalCursorPos` | wrap | `src/Hooks/DllHooks/User32.cpp:616` | not yet migrated |  |
-| `SetWindowLongA` | wrap | `src/Hooks/DllHooks/User32.cpp:744` | snapshot state |  |
-| `SetWindowLongPtrA` | wrap | `src/Hooks/DllHooks/User32.cpp:753` | snapshot state |  |
-| `SetWindowLongPtrW` | wrap | `src/Hooks/DllHooks/User32.cpp:762` | snapshot state |  |
-| `SetWindowLongW` | wrap | `src/Hooks/DllHooks/User32.cpp:771` | snapshot state |  |
-| `SetWindowsHookExA` | wrap | `src/Hooks/DllHooks/User32.cpp:392` | snapshot state |  |
-| `SetWindowsHookExW` | wrap | `src/Hooks/DllHooks/User32.cpp:392` | snapshot state |  |
-| `ShowWindow` | wrap | `src/Hooks/DllHooks/User32.cpp:780` | snapshot state |  |
-| `SystemParametersInfoA` | wrap | `src/Hooks/DllHooks/User32.cpp:35` | not yet migrated |  |
-| `SystemParametersInfoW` | wrap | `src/Hooks/DllHooks/User32.cpp:44` | not yet migrated |  |
-| `TranslateMessage` | wrap | `src/Hooks/DllHooks/User32.cpp:423` | not yet migrated |  |
-| `UnhookWindowsHookEx` | wrap | `src/Hooks/DllHooks/User32.cpp:436` | snapshot state |  |
-| `wsprintfA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6358` | not yet migrated |  |
+| `PeekMessageA` | wrap | `src/Hooks/DllHooks/User32.cpp:241` | re-entrant |  |
+| `PeekMessageW` | wrap | `src/Hooks/DllHooks/User32.cpp:250` | re-entrant |  |
+| `PostMessageA` | wrap | `src/Hooks/DllHooks/User32.cpp:259` | snapshot state |  |
+| `PostMessageW` | wrap | `src/Hooks/DllHooks/User32.cpp:268` | snapshot state |  |
+| `PostQuitMessage` | wrap | `src/Hooks/DllHooks/User32.cpp:277` | not yet migrated |  |
+| `PostThreadMessageA` | wrap | `src/Hooks/DllHooks/User32.cpp:293` | snapshot state |  |
+| `PostThreadMessageW` | wrap | `src/Hooks/DllHooks/User32.cpp:302` | snapshot state |  |
+| `RegisterClassExA` | wrap | `src/Hooks/DllHooks/User32.cpp:311` | snapshot state |  |
+| `RegisterClassExW` | wrap | `src/Hooks/DllHooks/User32.cpp:320` | snapshot state |  |
+| `SendMessageA` | wrap | `src/Hooks/DllHooks/User32.cpp:329` | re-entrant, snapshot state |  |
+| `SendMessageCallbackA` | wrap | `src/Hooks/DllHooks/User32.cpp:347` | not yet migrated |  |
+| `SendMessageTimeoutA` | wrap | `src/Hooks/DllHooks/User32.cpp:360` | not yet migrated |  |
+| `SendMessageW` | wrap | `src/Hooks/DllHooks/User32.cpp:338` | re-entrant, snapshot state |  |
+| `SendNotifyMessageA` | wrap | `src/Hooks/DllHooks/User32.cpp:373` | not yet migrated |  |
+| `SendNotifyMessageW` | wrap | `src/Hooks/DllHooks/User32.cpp:373` | not yet migrated |  |
+| `SetClipboardData` | wrap | `src/Hooks/DllHooks/User32.cpp:847` | not yet migrated |  |
+| `SetCursorPos` | wrap | `src/Hooks/DllHooks/User32.cpp:610` | not yet migrated |  |
+| `SetFocus` | wrap | `src/Hooks/DllHooks/User32.cpp:699` | snapshot state |  |
+| `SetForegroundWindow` | wrap | `src/Hooks/DllHooks/User32.cpp:721` | snapshot state |  |
+| `SetPhysicalCursorPos` | wrap | `src/Hooks/DllHooks/User32.cpp:610` | not yet migrated |  |
+| `SetWindowLongA` | wrap | `src/Hooks/DllHooks/User32.cpp:738` | snapshot state |  |
+| `SetWindowLongPtrA` | wrap | `src/Hooks/DllHooks/User32.cpp:747` | snapshot state |  |
+| `SetWindowLongPtrW` | wrap | `src/Hooks/DllHooks/User32.cpp:756` | snapshot state |  |
+| `SetWindowLongW` | wrap | `src/Hooks/DllHooks/User32.cpp:765` | snapshot state |  |
+| `SetWindowsHookExA` | wrap | `src/Hooks/DllHooks/User32.cpp:386` | snapshot state |  |
+| `SetWindowsHookExW` | wrap | `src/Hooks/DllHooks/User32.cpp:386` | snapshot state |  |
+| `ShowWindow` | wrap | `src/Hooks/DllHooks/User32.cpp:774` | snapshot state |  |
+| `SystemParametersInfoA` | wrap | `src/Hooks/DllHooks/User32.cpp:31` | not yet migrated |  |
+| `SystemParametersInfoW` | wrap | `src/Hooks/DllHooks/User32.cpp:40` | not yet migrated |  |
+| `TranslateMessage` | wrap | `src/Hooks/DllHooks/User32.cpp:417` | not yet migrated |  |
+| `UnhookWindowsHookEx` | wrap | `src/Hooks/DllHooks/User32.cpp:430` | snapshot state |  |
+| `wsprintfA` | wrap | `src/Hooks/DllHooks/Kernel32.cpp:6364` | not yet migrated |  |
 
 ## usp10 { #usp10 }
 
@@ -1378,43 +1378,43 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `rtcCreateObject2` | wrap | `src/Hooks/DllHooks/Vbe7.cpp:15` | not yet migrated |  |
-| `rtcEnvironBstr` | wrap | `src/Hooks/DllHooks/Vbe7.cpp:38` | snapshot state |  |
+| `rtcCreateObject2` | wrap | `src/Hooks/DllHooks/Vbe7.cpp:14` | not yet migrated |  |
+| `rtcEnvironBstr` | wrap | `src/Hooks/DllHooks/Vbe7.cpp:37` | snapshot state |  |
 
 ## vcruntime140 { #vcruntime140 }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `__C_specific_handler` | wrap | `src/Hooks/DllHooks/Vcruntime140.cpp:306` | unwinding, context switch, memory/loader, snapshot state |  |
-| `__CxxFrameHandler3` | wrap | `src/Hooks/DllHooks/Vcruntime140.cpp:604` | context switch, snapshot state |  |
-| `__CxxFrameHandler4` | wrap | `src/Hooks/DllHooks/Vcruntime140.cpp:748` | unwinding, context switch, snapshot state |  |
-| `_CxxThrowException` | wrap | `src/Hooks/DllHooks/Vcruntime140.cpp:879` | unwinding, context switch, snapshot state |  |
+| `__C_specific_handler` | wrap | `src/Hooks/DllHooks/Vcruntime140.cpp:402` | unwinding, context switch, memory/loader, snapshot state |  |
+| `__CxxFrameHandler3` | wrap | `src/Hooks/DllHooks/Vcruntime140.cpp:762` | context switch, snapshot state |  |
+| `__CxxFrameHandler4` | wrap | `src/Hooks/DllHooks/Vcruntime140.cpp:906` | unwinding, context switch, snapshot state |  |
+| `_CxxThrowException` | wrap | `src/Hooks/DllHooks/Vcruntime140.cpp:1036` | unwinding, context switch, snapshot state |  |
 
 ## vcruntime140_1 { #vcruntime140_1 }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `__C_specific_handler` | wrap | `src/Hooks/DllHooks/Vcruntime140.cpp:306` | unwinding, context switch, memory/loader, snapshot state |  |
-| `__CxxFrameHandler4` | wrap | `src/Hooks/DllHooks/Vcruntime140.cpp:748` | unwinding, context switch, snapshot state |  |
-| `_CxxThrowException` | wrap | `src/Hooks/DllHooks/Vcruntime140.cpp:879` | unwinding, context switch, snapshot state |  |
+| `__C_specific_handler` | wrap | `src/Hooks/DllHooks/Vcruntime140.cpp:402` | unwinding, context switch, memory/loader, snapshot state |  |
+| `__CxxFrameHandler4` | wrap | `src/Hooks/DllHooks/Vcruntime140.cpp:906` | unwinding, context switch, snapshot state |  |
+| `_CxxThrowException` | wrap | `src/Hooks/DllHooks/Vcruntime140.cpp:1036` | unwinding, context switch, snapshot state |  |
 
 ## version { #version }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `GetFileVersionInfoSizeW` | wrap | `src/Hooks/DllHooks/Version.cpp:36` | snapshot state |  |
-| `GetFileVersionInfoW` | wrap | `src/Hooks/DllHooks/Version.cpp:69` | snapshot state |  |
+| `GetFileVersionInfoSizeW` | wrap | `src/Hooks/DllHooks/Version.cpp:40` | snapshot state |  |
+| `GetFileVersionInfoW` | wrap | `src/Hooks/DllHooks/Version.cpp:73` | snapshot state |  |
 
 ## winhttp { #winhttp }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `WinHttpConnect` | wrap | `src/Hooks/DllHooks/Winhttp.cpp:34` | not yet migrated |  |
+| `WinHttpConnect` | wrap | `src/Hooks/DllHooks/Winhttp.cpp:33` | not yet migrated |  |
 | `WinHttpGetIEProxyConfigForCurrentUser` | edit | `hooks/winhttp.lua` |  |  |
 | `WinHttpGetProxyForUrl` | edit | `hooks/winhttp.lua` |  |  |
-| `WinHttpOpen` | wrap | `src/Hooks/DllHooks/Winhttp.cpp:15` | not yet migrated |  |
-| `WinHttpOpenRequest` | wrap | `src/Hooks/DllHooks/Winhttp.cpp:54` | not yet migrated |  |
-| `WinHttpQueryHeaders` | wrap | `src/Hooks/DllHooks/Winhttp.cpp:75` | snapshot state |  |
+| `WinHttpOpen` | wrap | `src/Hooks/DllHooks/Winhttp.cpp:14` | not yet migrated |  |
+| `WinHttpOpenRequest` | wrap | `src/Hooks/DllHooks/Winhttp.cpp:53` | not yet migrated |  |
+| `WinHttpQueryHeaders` | wrap | `src/Hooks/DllHooks/Winhttp.cpp:74` | snapshot state |  |
 | `WinHttpReceiveResponse` | edit | `hooks/winhttp.lua` |  |  |
 | `WinHttpSendRequest` | edit | `hooks/winhttp.lua` |  |  |
 | `WinHttpSetOption` | edit | `hooks/winhttp.lua` |  |  |
@@ -1430,10 +1430,10 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 | `HttpAddRequestHeadersW` | edit | `hooks/wininet.lua` |  |  |
 | `HttpEndRequestA` | edit | `hooks/wininet.lua` |  |  |
 | `HttpEndRequestW` | edit | `hooks/wininet.lua` |  |  |
-| `HttpOpenRequestA` | wrap | `src/Hooks/DllHooks/Wininet.cpp:95` | not yet migrated | `hooks/wininet.lua` |
-| `HttpOpenRequestW` | wrap | `src/Hooks/DllHooks/Wininet.cpp:116` | not yet migrated | `hooks/wininet.lua` |
-| `HttpQueryInfoA` | wrap | `src/Hooks/DllHooks/Wininet.cpp:142` | snapshot state | `hooks/wininet.lua` |
-| `HttpQueryInfoW` | wrap | `src/Hooks/DllHooks/Wininet.cpp:142` | snapshot state | `hooks/wininet.lua` |
+| `HttpOpenRequestA` | wrap | `src/Hooks/DllHooks/Wininet.cpp:94` | not yet migrated | `hooks/wininet.lua` |
+| `HttpOpenRequestW` | wrap | `src/Hooks/DllHooks/Wininet.cpp:115` | not yet migrated | `hooks/wininet.lua` |
+| `HttpQueryInfoA` | wrap | `src/Hooks/DllHooks/Wininet.cpp:136` | snapshot state | `hooks/wininet.lua` |
+| `HttpQueryInfoW` | wrap | `src/Hooks/DllHooks/Wininet.cpp:136` | snapshot state | `hooks/wininet.lua` |
 | `HttpSendRequestA` | edit | `hooks/wininet.lua` |  |  |
 | `HttpSendRequestExA` | edit | `hooks/wininet.lua` |  |  |
 | `HttpSendRequestExW` | edit | `hooks/wininet.lua` |  |  |
@@ -1441,15 +1441,15 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 | `InternetCloseHandle` | edit | `hooks/wininet.lua` |  |  |
 | `InternetConfirmZoneCrossingA` | edit | `hooks/wininet.lua` |  |  |
 | `InternetConfirmZoneCrossingW` | edit | `hooks/wininet.lua` |  |  |
-| `InternetConnectA` | wrap | `src/Hooks/DllHooks/Wininet.cpp:53` | not yet migrated | `hooks/wininet.lua` |
-| `InternetConnectW` | wrap | `src/Hooks/DllHooks/Wininet.cpp:74` | not yet migrated | `hooks/wininet.lua` |
+| `InternetConnectA` | wrap | `src/Hooks/DllHooks/Wininet.cpp:52` | not yet migrated | `hooks/wininet.lua` |
+| `InternetConnectW` | wrap | `src/Hooks/DllHooks/Wininet.cpp:73` | not yet migrated | `hooks/wininet.lua` |
 | `InternetCrackUrlA` | edit | `hooks/wininet.lua` |  |  |
 | `InternetCrackUrlW` | edit | `hooks/wininet.lua` |  |  |
 | `InternetGetConnectedState` | edit | `hooks/wininet.lua` |  |  |
-| `InternetOpenA` | wrap | `src/Hooks/DllHooks/Wininet.cpp:15` | not yet migrated | `hooks/wininet.lua` |
-| `InternetOpenUrlA` | wrap | `src/Hooks/DllHooks/Wininet.cpp:158` | not yet migrated | `hooks/wininet.lua` |
-| `InternetOpenUrlW` | wrap | `src/Hooks/DllHooks/Wininet.cpp:176` | not yet migrated | `hooks/wininet.lua` |
-| `InternetOpenW` | wrap | `src/Hooks/DllHooks/Wininet.cpp:34` | not yet migrated | `hooks/wininet.lua` |
+| `InternetOpenA` | wrap | `src/Hooks/DllHooks/Wininet.cpp:14` | not yet migrated | `hooks/wininet.lua` |
+| `InternetOpenUrlA` | wrap | `src/Hooks/DllHooks/Wininet.cpp:150` | not yet migrated | `hooks/wininet.lua` |
+| `InternetOpenUrlW` | wrap | `src/Hooks/DllHooks/Wininet.cpp:168` | not yet migrated | `hooks/wininet.lua` |
+| `InternetOpenW` | wrap | `src/Hooks/DllHooks/Wininet.cpp:33` | not yet migrated | `hooks/wininet.lua` |
 | `InternetReadFile` | edit | `hooks/wininet.lua` |  |  |
 | `InternetReadFileExA` | edit | `hooks/wininet.lua` |  |  |
 | `InternetSetOptionA` | edit | `hooks/wininet.lua` |  |  |
@@ -1459,8 +1459,8 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `timeGetTime` | wrap | `src/Hooks/DllHooks/Winmm.cpp:15` | not yet migrated |  |
-| `timeSetEvent` | wrap | `src/Hooks/DllHooks/Winmm.cpp:28` | not yet migrated |  |
+| `timeGetTime` | wrap | `src/Hooks/DllHooks/Winmm.cpp:14` | not yet migrated |  |
+| `timeSetEvent` | wrap | `src/Hooks/DllHooks/Winmm.cpp:27` | not yet migrated |  |
 
 ## wintrust { #wintrust }
 
@@ -1474,19 +1474,19 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `Accept` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:459` | not yet migrated |  |
-| `accept` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:459` | not yet migrated |  |
+| `Accept` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:465` | not yet migrated |  |
+| `accept` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:465` | not yet migrated |  |
 | `Bind` | edit | `hooks/ws2_32.lua` |  |  |
 | `bind` | edit | `hooks/ws2_32.lua` |  |  |
-| `closesocket` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:55` | snapshot state |  |
-| `connect` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:80` | snapshot state |  |
-| `freeaddrinfo` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:115` | not yet migrated |  |
-| `getaddrinfo` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:128` | memory/loader, snapshot state |  |
-| `GetAddrInfoExW` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:475` | snapshot state |  |
-| `GetAddrInfoW` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:489` | snapshot state |  |
-| `gethostbyname` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:184` | memory/loader, snapshot state |  |
-| `Gethostname` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:503` | snapshot state |  |
-| `gethostname` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:503` | snapshot state |  |
+| `closesocket` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:64` | snapshot state |  |
+| `connect` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:89` | snapshot state |  |
+| `freeaddrinfo` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:124` | not yet migrated |  |
+| `getaddrinfo` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:137` | memory/loader, snapshot state |  |
+| `GetAddrInfoExW` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:481` | snapshot state |  |
+| `GetAddrInfoW` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:495` | snapshot state |  |
+| `gethostbyname` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:193` | memory/loader, snapshot state |  |
+| `Gethostname` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:509` | snapshot state |  |
+| `gethostname` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:509` | snapshot state |  |
 | `htonl` | edit | `hooks/ws2_32.lua` |  |  |
 | `htons` | edit | `hooks/ws2_32.lua` |  |  |
 | `inet_addr` | edit | `hooks/ws2_32.lua` |  |  |
@@ -1495,41 +1495,41 @@ Debug CRT aliases, forwarder aliases and kernel-driver hooks are not listed. Bei
 | `listen` | edit | `hooks/ws2_32.lua` |  |  |
 | `ntohl` | edit | `hooks/ws2_32.lua` |  |  |
 | `ntohs` | edit | `hooks/ws2_32.lua` |  |  |
-| `recv` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:275` | snapshot state |  |
-| `recvfrom` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:237` | snapshot state |  |
+| `recv` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:284` | snapshot state |  |
+| `recvfrom` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:246` | snapshot state |  |
 | `select` | edit | `hooks/ws2_32.lua` |  |  |
-| `send` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:315` | snapshot state |  |
-| `sendto` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:352` | snapshot state |  |
+| `send` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:321` | snapshot state |  |
+| `sendto` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:358` | snapshot state |  |
 | `setsockopt` | edit | `hooks/ws2_32.lua` |  |  |
-| `shutdown` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:433` | snapshot state |  |
-| `socket` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:396` | snapshot state |  |
-| `WSAAccept` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:459` | not yet migrated |  |
+| `shutdown` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:439` | snapshot state |  |
+| `socket` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:402` | snapshot state |  |
+| `WSAAccept` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:465` | not yet migrated |  |
 | `WSACleanup` | edit | `hooks/ws2_32.lua` |  |  |
-| `WSAConnect` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:523` | snapshot state |  |
-| `WSAConnectByList` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:540` | snapshot state |  |
-| `WSAConnectByNameW` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:540` | snapshot state |  |
-| `WSAGetLastError` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:422` | snapshot state |  |
+| `WSAConnect` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:529` | snapshot state |  |
+| `WSAConnectByList` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:546` | snapshot state |  |
+| `WSAConnectByNameW` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:546` | snapshot state |  |
+| `WSAGetLastError` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:428` | snapshot state |  |
 | `WSAIoctl` | edit | `hooks/ws2_32.lua` |  |  |
-| `WSARecv` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:558` | snapshot state |  |
-| `WSARecvFrom` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:558` | snapshot state |  |
+| `WSARecv` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:564` | snapshot state |  |
+| `WSARecvFrom` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:564` | snapshot state |  |
 | `WSASend` | edit | `hooks/ws2_32.lua` |  |  |
 | `WSASendMsg` | edit | `hooks/ws2_32.lua` |  |  |
 | `WSASendTo` | edit | `hooks/ws2_32.lua` |  |  |
-| `WSASocketA` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:571` | not yet migrated |  |
-| `WSASocketW` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:571` | not yet migrated |  |
+| `WSASocketA` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:577` | not yet migrated |  |
+| `WSASocketW` | wrap | `src/Hooks/DllHooks/Ws2_32.cpp:577` | not yet migrated |  |
 | `WSAStartup` | edit | `hooks/ws2_32.lua` |  |  |
 
 ## wsock32 { #wsock32 }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `connect` | wrap | `src/Hooks/DllHooks/Wsock32.cpp:15` | snapshot state |  |
-| `recv` | wrap | `src/Hooks/DllHooks/Wsock32.cpp:20` | snapshot state |  |
-| `send` | wrap | `src/Hooks/DllHooks/Wsock32.cpp:25` | snapshot state |  |
+| `connect` | wrap | `src/Hooks/DllHooks/Wsock32.cpp:14` | snapshot state |  |
+| `recv` | wrap | `src/Hooks/DllHooks/Wsock32.cpp:22` | snapshot state |  |
+| `send` | wrap | `src/Hooks/DllHooks/Wsock32.cpp:30` | snapshot state |  |
 
 ## wtsapi32 { #wtsapi32 }
 
 | Export | Category | Base | Reason | Shipped wraps |
 |---|---|---|---|---|
-| `WTSEnumerateProcessesExW` | wrap | `src/Hooks/DllHooks/Wtsapi32.cpp:9` | not yet migrated |  |
-| `WTSEnumerateProcessesW` | wrap | `src/Hooks/DllHooks/Wtsapi32.cpp:26` | not yet migrated |  |
+| `WTSEnumerateProcessesExW` | wrap | `src/Hooks/DllHooks/Wtsapi32.cpp:8` | not yet migrated |  |
+| `WTSEnumerateProcessesW` | wrap | `src/Hooks/DllHooks/Wtsapi32.cpp:25` | not yet migrated |  |

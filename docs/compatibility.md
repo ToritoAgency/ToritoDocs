@@ -53,15 +53,15 @@ Labels come from a pre-Lua hook source audit, not tests against Windows.
 | `inseng` | 1 | 0 | 0 | 1 | 0 | 0 | `DownloadFile` stub |
 | `iphlpapi` | 5 | 0 | 0 | 5 | 0 | 0 | `GetAdaptersAddresses`/`Info`, `GetIpNetTable`, `IcmpSendEcho*` return `ERROR_NO_DATA`/timeout |
 | `jscript9` | 2 | 0 | 0 | 0 | 2 | 0 | `JsParseScript`, `JsRunScript` return `JsErrorNoCurrentContext` (no JS runtime) |
-| `kernel32` | 335 | 272 | 13 | 42 | 8 | 0 | File I/O, VMem, heaps, threads, sync, modules, env/time, resources, SEH/VEH implemented; `CreateProcess*`/`WinExec` unsupported |
-| `kernelbase` | 138 | 121 | 4 | 9 | 4 | 0 | Core Win32 base APIs (file, memory, sync, env, process/thread queries) implemented; `CreateProcess*` unsupported |
+| `kernel32` | 340 | 275 | 15 | 42 | 8 | 0 | File I/O, VMem, heaps, threads, sync, modules, env/time, resources, SEH/VEH implemented; `CreateProcess*`/`WinExec` unsupported |
+| `kernelbase` | 143 | 124 | 6 | 9 | 4 | 0 | Core Win32 base APIs (file, memory, sync, env, process/thread queries) implemented; `CreateProcess*` unsupported |
 | `mpr` | 7 | 3 | 0 | 4 | 0 | 0 | Network share enumeration/connection stubs and UNC path queries |
 | `msi` | 2 | 0 | 2 | 0 | 0 | 0 | `MsiInstallProductA/W` check VFS package existence and emit telemetry without executing MSI |
 | `msvcrt` | 2 | 0 | 0 | 1 | 1 | 0 | `srand` stub; `system()` returns `-1` (child process creation unsupported) |
 | `mswsock` | 3 | 0 | 1 | 2 | 0 | 0 | `ConnectEx` partial simulated socket; `NSPStartup`, `TransmitFile` stubs |
 | `ncrypt` | 14 | 0 | 4 | 10 | 0 | 0 | Simulated NCrypt/SSL key handles and packet stubs |
 | `netapi32` | 9 | 5 | 2 | 2 | 0 | 0 | Simulated join/domain/share/user queries |
-| `ntdll` | 231 | 154 | 7 | 56 | 12 | 2 | Native file/memory/section/registry/thread/sync/SEH/unwind APIs implemented; `NtCreateProcess*` & compression APIs unsupported; `NtLoadDriver`/`ZwLoadDriver` experimental |
+| `ntdll` | 233 | 156 | 7 | 56 | 12 | 2 | Native file/memory/section/registry/thread/sync/SEH/unwind APIs implemented; `NtCreateProcess*` & compression APIs unsupported; `NtLoadDriver`/`ZwLoadDriver` experimental |
 | `ntoskrnl` | 7 | 0 | 0 | 0 | 0 | 7 | `IoCreateDevice`, `IoCreateSymbolicLink`, `ObRegisterCallbacks`, `ObUnRegisterCallbacks`, `PsSetCreateProcessNotifyRoutine*`, `RtlInitUnicodeString` |
 | `ole32` | 8 | 0 | 0 | 7 | 1 | 0 | `CLSIDFromProgID*`/`CoCreateInstance*` return unregistered-class stubs; `OleConvertOLESTREAMToIStorage` unsupported |
 | `oleaut32` | 3 | 2 | 0 | 1 | 0 | 0 | `SysAllocString`, `SysFreeString` implemented; `VarBstrCat` stub |
@@ -90,6 +90,6 @@ Labels come from a pre-Lua hook source audit, not tests against Windows.
 | `ws2_32` | 44 | 11 | 19 | 14 | 0 | 0 | Byte-order/address helpers & `WSAStartup`/`closesocket` implemented; `socket`/`connect`/`send`/`recv` simulate sockets with optional offline fake responses |
 | `wsock32` | 3 | 0 | 3 | 0 | 0 | 0 | Delegates `connect`/`recv`/`send` to `ws2_32` |
 | `wtsapi32` | 2 | 0 | 0 | 2 | 0 | 0 | `WTSEnumerateProcesses*` return empty process list |
-| **All** | 1,221 | 798 | 93 | 283 | 38 | 9 | |
+| **All** | 1,233 | 807 | 96 | 281 | 40 | 9 | |
 
 Totals include 7 `ntoskrnl` hooks omitted from the [hook list](hooks/list.md).
