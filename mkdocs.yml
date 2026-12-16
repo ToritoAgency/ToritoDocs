@@ -1,0 +1,91 @@
+site_name: Torito
+site_description: A user-mode Windows emulator built on Unicorn, with API hooks you can edit or wrap in Lua.
+copyright: Torito is licensed under GPL-2.0-only.
+
+theme:
+  name: material
+  font: false
+  logo: assets/logo.svg
+  favicon: assets/favicon.svg
+  features:
+    - content.code.copy
+    - navigation.top
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme)"
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Follow system preference
+
+extra:
+  generator: false
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: false
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.snippets:
+      base_path: [docs/assets/diagrams]
+      check_paths: true
+
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    anchors: warn
+    unrecognized_links: warn
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Building and installing: building.md
+  - Architecture: architecture.md
+  - Hooks:
+      - Overview: hooks/overview.md
+      - Writing and editing: hooks/writing.md
+      - original() and wraps: hooks/original.md
+      - Lua hook API: hooks/lua-api.md
+      - What stays in C++: hooks/cpp.md
+      - Hook list: hooks/list.md
+  - C++ public API: cpp-api.md
+  - Configuration: configuration.md
+  - Compatibility: compatibility.md
+  - Windows assets: windows-assets.md
+  - Prepare the VFS: vfs.md
+  - Kernel drivers: drivers.md
+  - Snapshots: snapshots.md
+  - Testing: testing.md
+  - Limitations: limitations.md
+  - Security: security.md
+  - Contributing: contributing.md
+  - License: license.md

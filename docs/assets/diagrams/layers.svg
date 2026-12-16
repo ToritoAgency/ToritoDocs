@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Edit versus wrap">
+  <g fill="none" stroke="currentColor" stroke-width="1.2">
+    <rect x="40" y="40" width="290" height="50" rx="4" stroke-dasharray="4 4"/>
+    <rect x="40" y="106" width="290" height="60" rx="4" stroke-width="2.4"/>
+    <rect x="390" y="40" width="290" height="50" rx="4" stroke-dasharray="4 4"/>
+    <rect x="390" y="106" width="290" height="60" rx="4"/>
+    <rect x="390" y="106" width="290" height="60" rx="4" transform="translate(5 5)" opacity="0.35"/>
+    <path d="M175 90V106 M195 106V90 M525 90V106 M545 106V90"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="185" y="22">edit: the base is a Lua file</text>
+    <text x="535" y="22">wrap: the base is C++</text>
+    <text x="185" y="62">torito.wrap (optional)</text>
+    <text x="185" y="80" class="sub">your layer</text>
+    <text x="185" y="132">hooks/*.lua</text>
+    <text x="185" y="152" class="sub">change it, no rebuild</text>
+    <text x="535" y="62">torito.wrap</text>
+    <text x="535" y="80" class="sub">before and after, via proc:original()</text>
+    <text x="535" y="132">src/Hooks/*.cpp</text>
+    <text x="535" y="152" class="sub">changing it needs a rebuild</text>
+    <text x="360" y="220">Calls enter at the top. original() moves one layer down.</text>
+    <text x="360" y="244" class="sub">A wrap that never calls original() replaces everything below it.</text>
+  </g>
+</svg>

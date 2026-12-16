@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-label="Hook dispatch flow">
+  <defs>
+    <marker id="d-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L8 4L0 8z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="currentColor" stroke-width="1.2">
+    <rect x="190" y="10" width="340" height="44" rx="4"/>
+    <rect x="190" y="84" width="340" height="44" rx="4"/>
+    <rect x="190" y="158" width="340" height="44" rx="4"/>
+    <rect x="190" y="232" width="340" height="44" rx="4"/>
+    <rect x="30" y="322" width="200" height="60" rx="4"/>
+    <rect x="260" y="322" width="200" height="60" rx="4"/>
+    <rect x="490" y="322" width="200" height="60" rx="4"/>
+    <rect x="30" y="422" width="200" height="44" rx="4"/>
+    <rect x="190" y="500" width="340" height="44" rx="4"/>
+    <path marker-end="url(#d-arrow)" d="M360 54V84"/>
+    <path marker-end="url(#d-arrow)" d="M360 128V158"/>
+    <path marker-end="url(#d-arrow)" d="M360 202V232"/>
+    <path marker-end="url(#d-arrow)" d="M360 276V298H130V322"/>
+    <path marker-end="url(#d-arrow)" d="M360 276V322"/>
+    <path marker-end="url(#d-arrow)" d="M360 276V298H590V322"/>
+    <path marker-end="url(#d-arrow)" d="M130 382V422"/>
+    <path marker-end="url(#d-arrow)" d="M130 466V482H320V500"/>
+    <path marker-end="url(#d-arrow)" d="M360 382V500"/>
+    <path marker-end="url(#d-arrow)" d="M590 382V482H400V500"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="360" y="37">Guest calls a DLL export (or syscall)</text>
+    <text x="360" y="111">Engine traps the address</text>
+    <text x="360" y="185">Breakpoints and pending overrides</text>
+    <text x="360" y="259">Resolve layers for dll!export</text>
+    <text x="130" y="348">Lua involved</text>
+    <text x="130" y="367" class="sub">wraps, latest outermost</text>
+    <text x="360" y="348">C++ hook only</text>
+    <text x="360" y="367" class="sub">compiled implementation</text>
+    <text x="590" y="348">No implementation</text>
+    <text x="590" y="367" class="sub">logs (Unhandled), returns 0</text>
+    <text x="130" y="449">base: Lua or C++</text>
+    <text x="360" y="527">EAX/RAX, stack cleanup, return</text>
+  </g>
+</svg>

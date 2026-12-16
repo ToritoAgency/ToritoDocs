@@ -1,0 +1,131 @@
+/* Strictly monochrome theme. Fonts are vendored (SIL OFL 1.1), nothing is fetched at run time. */
+
+@font-face {
+  font-family: "Orbitron";
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("../assets/fonts/Orbitron.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-weight: 100 800;
+  font-display: swap;
+  src: url("../assets/fonts/JetBrainsMono.ttf") format("truetype");
+}
+
+:root {
+  --md-text-font: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial;
+  --md-code-font: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+
+/* Light */
+[data-md-color-scheme="default"] {
+  --t-bg: #ffffff;
+  --t-surface: #f4f5f6;
+  --t-line: #d9dbde;
+  --t-fg: #40464d;
+  --t-strong: #24282d;
+  --t-muted: #505760;
+  --t-faint: #888888;
+}
+
+/* Dark */
+[data-md-color-scheme="slate"] {
+  --t-bg: #111214;
+  --t-surface: #191b1e;
+  --t-line: #2e3237;
+  --t-fg: #aaaeb4;
+  --t-strong: #d4d6d9;
+  --t-muted: #9ca3af;
+  --t-faint: #888888;
+}
+
+[data-md-color-scheme] {
+  --md-default-bg-color: var(--t-bg);
+  --md-default-fg-color: var(--t-strong);
+  --md-default-fg-color--light: var(--t-muted);
+  --md-default-fg-color--lighter: var(--t-faint);
+  --md-default-fg-color--lightest: var(--t-line);
+  --md-primary-fg-color: var(--t-bg);
+  --md-primary-fg-color--light: var(--t-surface);
+  --md-primary-fg-color--dark: var(--t-bg);
+  --md-primary-bg-color: var(--t-strong);
+  --md-primary-bg-color--light: var(--t-muted);
+  --md-accent-fg-color: var(--t-faint);
+  --md-accent-fg-color--transparent: rgba(136, 136, 136, 0.1);
+  --md-accent-bg-color: var(--t-bg);
+  --md-typeset-color: var(--t-fg);
+  --md-typeset-a-color: var(--t-strong);
+  --md-typeset-mark-color: rgba(136, 136, 136, 0.3);
+  --md-code-bg-color: var(--t-surface);
+  --md-code-fg-color: var(--t-strong);
+  --md-code-hl-color: var(--t-faint);
+  --md-code-hl-color--light: rgba(136, 136, 136, 0.18);
+  --md-code-hl-number-color: var(--t-fg);
+  --md-code-hl-special-color: var(--t-strong);
+  --md-code-hl-function-color: var(--t-strong);
+  --md-code-hl-constant-color: var(--t-fg);
+  --md-code-hl-keyword-color: var(--t-strong);
+  --md-code-hl-string-color: var(--t-muted);
+  --md-code-hl-name-color: var(--t-strong);
+  --md-code-hl-operator-color: var(--t-muted);
+  --md-code-hl-punctuation-color: var(--t-muted);
+  --md-code-hl-comment-color: var(--t-faint);
+  --md-code-hl-generic-color: var(--t-muted);
+  --md-code-hl-variable-color: var(--t-fg);
+  --md-footer-bg-color: var(--t-surface);
+  --md-footer-bg-color--dark: var(--t-surface);
+  --md-footer-fg-color: var(--t-strong);
+  --md-footer-fg-color--light: var(--t-muted);
+  --md-footer-fg-color--lighter: var(--t-faint);
+}
+
+.md-header { border-bottom: 1px solid var(--t-line); box-shadow: none; }
+.md-header--shadow { box-shadow: none; }
+
+.md-header__title,
+.md-typeset h1,
+.md-typeset h2,
+.md-nav__title {
+  font-family: "Orbitron", sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.md-typeset h1 { color: var(--t-strong); font-weight: 700; margin-bottom: 1.6em; }
+.md-typeset h2 { color: var(--t-strong); font-weight: 600; font-size: 1.2em; margin-top: 2.6em; }
+.md-typeset h3, .md-typeset h4 { font-family: "JetBrains Mono", monospace; font-weight: 600; margin-top: 2em; }
+.md-nav, .md-typeset th, .md-footer, .md-search__input { font-family: "JetBrains Mono", monospace; }
+.md-typeset { line-height: 1.75; }
+.md-content__inner { padding-bottom: 4rem; }
+
+.md-typeset a { text-decoration: underline; text-decoration-color: var(--t-faint); text-underline-offset: 3px; }
+.md-typeset a:hover { color: var(--t-faint); }
+.md-typeset .headerlink { text-decoration: none; }
+.md-nav__link--active, .md-nav__item .md-nav__link--active { color: var(--t-strong); font-weight: 700; }
+
+.md-typeset table:not([class]) { border: 1px solid var(--t-line); box-shadow: none; }
+.md-typeset table:not([class]) th { border-bottom: 1px solid var(--t-faint); }
+
+/* Every admonition type uses the same greys */
+.md-typeset .admonition,
+.md-typeset details { border: 1px solid var(--t-line); border-left: 3px solid var(--t-faint); box-shadow: none; }
+.md-typeset [class] > .admonition-title,
+.md-typeset [class] > summary { background-color: var(--t-surface); }
+.md-typeset [class] > .admonition-title::before,
+.md-typeset [class] > summary::before,
+.md-typeset [class] > summary::after { background-color: var(--t-muted); }
+
+/* Home hero */
+.hero { text-align: center; margin: 3rem 0 4rem; }
+.hero img { display: block; margin: 0 auto; max-width: 100%; }
+.md-typeset .hero h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.hero-links { font-family: "JetBrains Mono", monospace; margin-top: 2rem; }
+.hero-links a { margin: 0 0.8rem; }
+
+/* Diagrams */
+.md-typeset figure.diagram { width: 100%; margin: 2.5rem 0; overflow-x: auto; color: var(--t-fg); }
+.diagram svg { display: block; margin: 0 auto; width: 100%; max-width: 40rem; height: auto; }
+.diagram text { font-family: "JetBrains Mono", monospace; font-size: 13px; fill: currentColor; }
+.diagram text.sub { font-size: 11px; fill: var(--t-faint); }
+.diagram figcaption { font-family: "JetBrains Mono", monospace; text-align: center; font-size: 0.65rem; color: var(--t-muted); margin-top: 1rem; }
