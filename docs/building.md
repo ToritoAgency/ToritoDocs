@@ -33,7 +33,7 @@ cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
 cmake --build build --parallel
 ```
 
-Outputs `build/libtorito.so` (version 2.3.0, `SOVERSION` 2) and `build/generated/torito/Version.hpp`.
+Outputs `build/libtorito.so` (version 0.1.0, `SOVERSION` 0) and `build/generated/torito/Version.hpp`.
 
 ## Options
 
