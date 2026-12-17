@@ -42,4 +42,4 @@ The hooks directory and `SetLuaScript()` execute as host code, so write access t
 
 ## Reporting a vulnerability
 
-Report vulnerabilities privately via GitHub Security Advisories (Security > Advisories > Report a vulnerability), never in public issues. Include version or commit, component, minimal benign reproduction, and impact. Supported releases: 2.3.x.
+Report vulnerabilities privately via GitHub Security Advisories (Security > Advisories > Report a vulnerability), never in public issues. Include version or commit, component, minimal benign reproduction, and impact.
